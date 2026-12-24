@@ -3,7 +3,7 @@
     "rank": 1,
     "clan_name": "魔女的夜宴",
     "leader_name": "doctordoor",
-    "damage": 12766800000,
+    "damage": 26996800000,
     "member_num": 30,
     "grade_rank": 2
   },
@@ -11,3728 +11,5040 @@
     "rank": 2,
     "clan_name": "小小甜心 忍忍分心",
     "leader_name": "小忍",
-    "damage": 9920800000,
+    "damage": 23871800000,
     "member_num": 30,
     "grade_rank": 7
   },
   "3": {
     "rank": 3,
-    "clan_name": "阿库娅大家族",
-    "leader_name": "泠鸢会口胡",
-    "damage": 8707800000,
+    "clan_name": "U.N.A",
+    "leader_name": "妖精リィフ",
+    "damage": 19047800000,
     "member_num": 30,
-    "grade_rank": 18
+    "grade_rank": 1
   },
   "4": {
     "rank": 4,
+    "clan_name": "可是宗宗也很帅啊…",
+    "leader_name": "教主一枚",
+    "damage": 15093800000,
+    "member_num": 30,
+    "grade_rank": 17
+  },
+  "5": {
+    "rank": 5,
+    "clan_name": "阿库娅大家族",
+    "leader_name": "泠鸢会口胡",
+    "damage": 14434800000,
+    "member_num": 30,
+    "grade_rank": 18
+  },
+  "6": {
+    "rank": 6,
+    "clan_name": "挠痒挠到早上五点起",
+    "leader_name": "灰之魔女",
+    "damage": 13216800000,
+    "member_num": 30,
+    "grade_rank": 33
+  },
+  "7": {
+    "rank": 7,
+    "clan_name": "星夜奇迹",
+    "leader_name": "雪风没有neri",
+    "damage": 11138800000,
+    "member_num": 30,
+    "grade_rank": 14
+  },
+  "8": {
+    "rank": 8,
+    "clan_name": "梦咲莲",
+    "leader_name": "恩匹希",
+    "damage": 10723800000,
+    "member_num": 30,
+    "grade_rank": 13
+  },
+  "9": {
+    "rank": 9,
+    "clan_name": "千恋万花",
+    "leader_name": "傘",
+    "damage": 9327800000,
+    "member_num": 30,
+    "grade_rank": 3
+  },
+  "10": {
+    "rank": 10,
+    "clan_name": "泳装限定Ray仔",
+    "leader_name": "大沐木兽",
+    "damage": 8497800000,
+    "member_num": 30,
+    "grade_rank": 169
+  },
+  "11": {
+    "rank": 11,
+    "clan_name": "世间万物皆可萌",
+    "leader_name": "雪莲莹",
+    "damage": 7974800000,
+    "member_num": 30,
+    "grade_rank": 164
+  },
+  "12": {
+    "rank": 12,
     "clan_name": "上弦月",
     "leader_name": "拖油瓶",
     "damage": 7632800000,
     "member_num": 30,
     "grade_rank": 426
   },
-  "5": {
-    "rank": 5,
-    "clan_name": "世间万物皆可萌",
-    "leader_name": "雪莲莹",
-    "damage": 6380800000,
+  "13": {
+    "rank": 13,
+    "clan_name": "会长连井全员厕纸出货",
+    "leader_name": "福.",
+    "damage": 7353800000,
     "member_num": 30,
-    "grade_rank": 164
+    "grade_rank": 70
   },
-  "6": {
-    "rank": 6,
-    "clan_name": "U.N.A",
-    "leader_name": "妖精リィフ",
-    "damage": 6275800000,
+  "14": {
+    "rank": 14,
+    "clan_name": "莫挨老子",
+    "leader_name": "mashiro",
+    "damage": 7353800000,
     "member_num": 30,
-    "grade_rank": 1
+    "grade_rank": 21
   },
-  "7": {
-    "rank": 7,
-    "clan_name": "可是宗宗也很帅啊…",
-    "leader_name": "教主一枚",
-    "damage": 6027800000,
+  "15": {
+    "rank": 15,
+    "clan_name": "早莲姬",
+    "leader_name": "砰砰",
+    "damage": 6834800000,
     "member_num": 30,
-    "grade_rank": 17
+    "grade_rank": 32
   },
-  "8": {
-    "rank": 8,
-    "clan_name": "泳装限定Ray仔",
-    "leader_name": "大沐木兽",
-    "damage": 4957800000,
+  "16": {
+    "rank": 16,
+    "clan_name": "凯露保护协会",
+    "leader_name": "Saki",
+    "damage": 6585800000,
     "member_num": 30,
-    "grade_rank": 169
+    "grade_rank": 12
   },
-  "9": {
-    "rank": 9,
-    "clan_name": "梦咲莲",
-    "leader_name": "恩匹希",
+  "17": {
+    "rank": 17,
+    "clan_name": "菠萝猫与菠萝包",
+    "leader_name": "沫沫",
+    "damage": 5856800000,
+    "member_num": 30,
+    "grade_rank": 58
+  },
+  "18": {
+    "rank": 18,
+    "clan_name": "理理小屋",
+    "leader_name": "尘仝",
+    "damage": 5585800000,
+    "member_num": 30,
+    "grade_rank": 109
+  },
+  "19": {
+    "rank": 19,
+    "clan_name": "猫猫头坟场",
+    "leader_name": "白澜",
+    "damage": 5341800000,
+    "member_num": 30,
+    "grade_rank": 121
+  },
+  "20": {
+    "rank": 20,
+    "clan_name": "誓史效忠库洛王国",
+    "leader_name": "moonshell",
+    "damage": 5268800000,
+    "member_num": 30,
+    "grade_rank": 102
+  },
+  "21": {
+    "rank": 21,
+    "clan_name": "雪中红蝶",
+    "leader_name": "丹下樱",
+    "damage": 5057800000,
+    "member_num": 30,
+    "grade_rank": 92
+  },
+  "22": {
+    "rank": 22,
+    "clan_name": "偶像研究社",
+    "leader_name": "我永远喜欢妹弓",
     "damage": 4717800000,
     "member_num": 30,
-    "grade_rank": 13
+    "grade_rank": 517
   },
-  "10": {
-    "rank": 10,
-    "clan_name": "挠痒挠到早上五点起",
-    "leader_name": "灰之魔女",
-    "damage": 4538800000,
-    "member_num": 30,
-    "grade_rank": 33
-  },
-  "11": {
-    "rank": 11,
+  "23": {
+    "rank": 23,
     "clan_name": "闲散茶坊",
     "leader_name": "luren",
     "damage": 4228800000,
     "member_num": 30,
     "grade_rank": 245
   },
-  "12": {
-    "rank": 12,
-    "clan_name": "星夜奇迹",
-    "leader_name": "雪风没有neri",
-    "damage": 4119600000,
-    "member_num": 30,
-    "grade_rank": 14
-  },
-  "13": {
-    "rank": 13,
-    "clan_name": "千恋万花",
-    "leader_name": "傘",
-    "damage": 3839200000,
-    "member_num": 30,
-    "grade_rank": 3
-  },
-  "14": {
-    "rank": 14,
-    "clan_name": "洛水樱花庄",
-    "leader_name": "修罗晓夜",
-    "damage": 3662400000,
-    "member_num": 30,
-    "grade_rank": 188
-  },
-  "15": {
-    "rank": 15,
+  "24": {
+    "rank": 24,
     "clan_name": "东方神秘楼",
     "leader_name": "神秘人K",
-    "damage": 3648800000,
+    "damage": 4228800000,
     "member_num": 30,
     "grade_rank": 39
   },
-  "16": {
-    "rank": 16,
-    "clan_name": "莫挨老子",
-    "leader_name": "mashiro",
-    "damage": 3578000000,
+  "25": {
+    "rank": 25,
+    "clan_name": "柴火鸡广西分鸡",
+    "leader_name": "首领荷夫",
+    "damage": 4228800000,
     "member_num": 30,
-    "grade_rank": 21
+    "grade_rank": 31
   },
-  "17": {
-    "rank": 17,
+  "26": {
+    "rank": 26,
+    "clan_name": "腰 素 察 觉",
+    "leader_name": "贝尔菲戈尔",
+    "damage": 3968800000,
+    "member_num": 30,
+    "grade_rank": 112
+  },
+  "27": {
+    "rank": 27,
+    "clan_name": "洛水樱花庄",
+    "leader_name": "修罗晓夜",
+    "damage": 3813200000,
+    "member_num": 30,
+    "grade_rank": 188
+  },
+  "28": {
+    "rank": 28,
+    "clan_name": "冲鸭",
+    "leader_name": "Jockey群友5",
+    "damage": 3524000000,
+    "member_num": 30,
+    "grade_rank": 85
+  },
+  "29": {
+    "rank": 29,
     "clan_name": "Seminar",
     "leader_name": "ycy",
     "damage": 3439200000,
     "member_num": 24,
     "grade_rank": 915
   },
-  "18": {
-    "rank": 18,
+  "30": {
+    "rank": 30,
     "clan_name": "pcr麻将部",
     "leader_name": "咲畑梨深",
     "damage": 3414800000,
     "member_num": 30,
     "grade_rank": 601
   },
-  "19": {
-    "rank": 19,
-    "clan_name": "会长连井全员厕纸出货",
-    "leader_name": "福.",
-    "damage": 3399200000,
+  "31": {
+    "rank": 31,
+    "clan_name": "幻梦织羽",
+    "leader_name": "无视id效果影响",
+    "damage": 3373200000,
     "member_num": 30,
-    "grade_rank": 70
+    "grade_rank": 294
   },
-  "20": {
-    "rank": 20,
-    "clan_name": "理理小屋",
-    "leader_name": "尘仝",
-    "damage": 3333200000,
-    "member_num": 30,
-    "grade_rank": 109
-  },
-  "21": {
-    "rank": 21,
-    "clan_name": "雪中红蝶",
-    "leader_name": "丹下樱",
-    "damage": 3259200000,
-    "member_num": 30,
-    "grade_rank": 92
-  },
-  "22": {
-    "rank": 22,
+  "32": {
+    "rank": 32,
     "clan_name": "恶女的荣冠",
     "leader_name": "咸鱼司令：） 8",
     "damage": 3244000000,
     "member_num": 30,
     "grade_rank": 395
   },
-  "23": {
-    "rank": 23,
-    "clan_name": "猫猫头坟场",
-    "leader_name": "白澜",
-    "damage": 3084000000,
+  "33": {
+    "rank": 33,
+    "clan_name": "初音想要早早睡",
+    "leader_name": "牙白 ",
+    "damage": 2873200000,
     "member_num": 30,
-    "grade_rank": 121
+    "grade_rank": 81
   },
-  "24": {
-    "rank": 24,
-    "clan_name": "早莲姬",
-    "leader_name": "砰砰",
-    "damage": 3068400000,
-    "member_num": 30,
-    "grade_rank": 32
+  "34": {
+    "rank": 34,
+    "clan_name": "悠哉咸鱼Ri常",
+    "leader_name": "悠哉游玩R常",
+    "damage": 2819200000,
+    "member_num": 5,
+    "grade_rank": 2335
   },
-  "25": {
-    "rank": 25,
-    "clan_name": "幻梦织羽",
-    "leader_name": "无视id效果影响",
-    "damage": 2793200000,
-    "member_num": 30,
-    "grade_rank": 294
+  "35": {
+    "rank": 35,
+    "clan_name": "咸鱼月升养老院",
+    "leader_name": "攻玉",
+    "damage": 2819200000,
+    "member_num": 18,
+    "grade_rank": 1319
   },
-  "26": {
-    "rank": 26,
-    "clan_name": "偶像研究社",
-    "leader_name": "我永远喜欢妹弓",
-    "damage": 2720800000,
-    "member_num": 30,
-    "grade_rank": 517
-  },
-  "27": {
-    "rank": 27,
+  "36": {
+    "rank": 36,
     "clan_name": "出众",
     "leader_name": "神浔二号",
     "damage": 2625200000,
     "member_num": 30,
     "grade_rank": 1148
   },
-  "28": {
-    "rank": 28,
+  "37": {
+    "rank": 37,
     "clan_name": "一剑永远滴神",
     "leader_name": "牧濑红莉栖",
     "damage": 2585200000,
     "member_num": 30,
     "grade_rank": 174
   },
-  "29": {
-    "rank": 29,
-    "clan_name": "菠萝猫与菠萝包",
-    "leader_name": "沫沫",
+  "38": {
+    "rank": 38,
+    "clan_name": "猫窝ReVange",
+    "leader_name": "玲心",
     "damage": 2585200000,
-    "member_num": 30,
-    "grade_rank": 58
+    "member_num": 29,
+    "grade_rank": 367
   },
-  "30": {
-    "rank": 30,
-    "clan_name": "腰 素 察 觉",
-    "leader_name": "贝尔菲戈尔",
+  "39": {
+    "rank": 39,
+    "clan_name": "==",
+    "leader_name": "=",
     "damage": 2585200000,
-    "member_num": 30,
-    "grade_rank": 112
+    "member_num": 25,
+    "grade_rank": 973
   },
-  "31": {
-    "rank": 31,
+  "40": {
+    "rank": 40,
+    "clan_name": "条纹面包会喵叫",
+    "leader_name": "特大份宇宙炒饭",
+    "damage": 2556000000,
+    "member_num": 25,
+    "grade_rank": 966
+  },
+  "41": {
+    "rank": 41,
     "clan_name": "北宇治吹奏部",
     "leader_name": "笑尘",
     "damage": 2528400000,
     "member_num": 30,
     "grade_rank": 36
   },
-  "32": {
-    "rank": 32,
+  "42": {
+    "rank": 42,
+    "clan_name": "小仓唯应援协会",
+    "leader_name": "小曜",
+    "damage": 2528400000,
+    "member_num": 29,
+    "grade_rank": 229
+  },
+  "43": {
+    "rank": 43,
     "clan_name": "猫猫蓄电站",
     "leader_name": "藏猫儿猫藏",
     "damage": 2457600000,
     "member_num": 30,
     "grade_rank": 76
   },
-  "33": {
-    "rank": 33,
-    "clan_name": "咸鱼月升养老院",
-    "leader_name": "攻玉",
-    "damage": 2351200000,
-    "member_num": 18,
-    "grade_rank": 1319
+  "44": {
+    "rank": 44,
+    "clan_name": "最终天堂",
+    "leader_name": "29号技师",
+    "damage": 2296000000,
+    "member_num": 30,
+    "grade_rank": 148
   },
-  "34": {
-    "rank": 34,
+  "45": {
+    "rank": 45,
+    "clan_name": "Ciallo！",
+    "leader_name": "丰川祥子",
+    "damage": 2223600000,
+    "member_num": 30,
+    "grade_rank": 61
+  },
+  "46": {
+    "rank": 46,
     "clan_name": "BabyMetal",
     "leader_name": "初夏灬清新",
     "damage": 2185200000,
     "member_num": 30,
     "grade_rank": 99
   },
-  "35": {
-    "rank": 35,
+  "47": {
+    "rank": 47,
+    "clan_name": "茜美美同好会",
+    "leader_name": "天赐的欧洲海豹",
+    "damage": 2180400000,
+    "member_num": 30,
+    "grade_rank": 177
+  },
+  "48": {
+    "rank": 48,
+    "clan_name": "珂朵莉的帽子",
+    "leader_name": "希洛",
+    "damage": 2169600000,
+    "member_num": 30,
+    "grade_rank": 56
+  },
+  "49": {
+    "rank": 49,
     "clan_name": "碧蓝航线R",
     "leader_name": "九音",
     "damage": 2158800000,
     "member_num": 27,
     "grade_rank": 1018
   },
-  "36": {
-    "rank": 36,
+  "50": {
+    "rank": 50,
+    "clan_name": "星落香澄",
+    "leader_name": "雾原霞",
+    "damage": 2154400000,
+    "member_num": 30,
+    "grade_rank": 83
+  },
+  "51": {
+    "rank": 51,
     "clan_name": "幻梦织旅",
     "leader_name": "酒酒霸霸",
     "damage": 2114400000,
     "member_num": 30,
     "grade_rank": 113
   },
-  "37": {
-    "rank": 37,
-    "clan_name": "Ciallo！",
-    "leader_name": "丰川祥子",
+  "52": {
+    "rank": 52,
+    "clan_name": "60年目东方裁判",
+    "leader_name": "魔术猪",
     "damage": 2114400000,
     "member_num": 30,
-    "grade_rank": 61
+    "grade_rank": 133
   },
-  "38": {
-    "rank": 38,
-    "clan_name": "柴火鸡广西分鸡",
-    "leader_name": "首领荷夫",
-    "damage": 2114400000,
-    "member_num": 30,
-    "grade_rank": 31
-  },
-  "39": {
-    "rank": 39,
+  "53": {
+    "rank": 53,
     "clan_name": "海猫茶屋",
     "leader_name": "波波",
     "damage": 2103600000,
     "member_num": 29,
     "grade_rank": 311
   },
-  "40": {
-    "rank": 40,
+  "54": {
+    "rank": 54,
     "clan_name": "塞拉伊诺大图书馆",
     "leader_name": "残暴正义号",
     "damage": 2098800000,
     "member_num": 30,
     "grade_rank": 343
   },
-  "41": {
-    "rank": 41,
-    "clan_name": "初音想要早早睡",
-    "leader_name": "牙白 ",
-    "damage": 1974400000,
+  "55": {
+    "rank": 55,
+    "clan_name": "冰川极光.Solar",
+    "leader_name": "星白极光",
+    "damage": 1990000000,
     "member_num": 30,
-    "grade_rank": 81
+    "grade_rank": 144
   },
-  "42": {
-    "rank": 42,
-    "clan_name": "誓史效忠库洛王国",
-    "leader_name": "moonshell",
-    "damage": 1958800000,
-    "member_num": 30,
-    "grade_rank": 102
-  },
-  "43": {
-    "rank": 43,
+  "56": {
+    "rank": 56,
     "clan_name": "麝香葡萄之夜",
     "leader_name": "凉潇 ",
     "damage": 1771200000,
     "member_num": 30,
     "grade_rank": 234
   },
-  "44": {
-    "rank": 44,
+  "57": {
+    "rank": 57,
     "clan_name": "阿哈利姆神杖",
     "leader_name": "可爱的猫猫",
     "damage": 1771200000,
     "member_num": 30,
     "grade_rank": 474
   },
-  "45": {
-    "rank": 45,
+  "58": {
+    "rank": 58,
     "clan_name": "血小板的花嫁",
     "leader_name": "clear血小板",
     "damage": 1771200000,
     "member_num": 27,
     "grade_rank": 388
   },
-  "46": {
-    "rank": 46,
+  "59": {
+    "rank": 59,
+    "clan_name": "马赞娜的冬天",
+    "leader_name": "怜",
+    "damage": 1771200000,
+    "member_num": 30,
+    "grade_rank": 268
+  },
+  "60": {
+    "rank": 60,
+    "clan_name": "L.B.",
+    "leader_name": "青空架夜",
+    "damage": 1771200000,
+    "member_num": 30,
+    "grade_rank": 137
+  },
+  "61": {
+    "rank": 61,
+    "clan_name": "妮可牧场",
+    "leader_name": "悠祈天青",
+    "damage": 1771200000,
+    "member_num": 30,
+    "grade_rank": 173
+  },
+  "62": {
+    "rank": 62,
     "clan_name": "可可罗天下第一",
     "leader_name": "时野",
     "damage": 1769600000,
     "member_num": 24,
     "grade_rank": 1465
   },
-  "47": {
-    "rank": 47,
+  "63": {
+    "rank": 63,
     "clan_name": "下午嚒嚒茶",
     "leader_name": "大梦想家  4进群",
     "damage": 1769600000,
     "member_num": 30,
     "grade_rank": 348
   },
-  "48": {
-    "rank": 48,
+  "64": {
+    "rank": 64,
     "clan_name": "多聚酶链式反应",
     "leader_name": "三玖",
     "damage": 1769600000,
     "member_num": 19,
     "grade_rank": 2729
   },
-  "49": {
-    "rank": 49,
-    "clan_name": "冲鸭",
-    "leader_name": "Jockey群友5",
-    "damage": 1768000000,
-    "member_num": 30,
-    "grade_rank": 85
+  "65": {
+    "rank": 65,
+    "clan_name": "狂气侵染的不思议国",
+    "leader_name": "珂学家",
+    "damage": 1769600000,
+    "member_num": 28,
+    "grade_rank": 929
   },
-  "50": {
-    "rank": 50,
+  "66": {
+    "rank": 66,
+    "clan_name": "天之国",
+    "leader_name": "初夏妙意",
+    "damage": 1769600000,
+    "member_num": 30,
+    "grade_rank": 599
+  },
+  "67": {
+    "rank": 67,
     "clan_name": "深夜小食堂",
     "leader_name": "feizhai幻",
     "damage": 1740400000,
     "member_num": 23,
     "grade_rank": 1385
   },
-  "51": {
-    "rank": 51,
+  "68": {
+    "rank": 68,
     "clan_name": "stella",
     "leader_name": "谷恒条野",
     "damage": 1740400000,
     "member_num": 26,
     "grade_rank": 783
   },
-  "52": {
-    "rank": 52,
+  "69": {
+    "rank": 69,
     "clan_name": "冰川极光.White",
     "leader_name": "星野极光",
     "damage": 1740400000,
     "member_num": 30,
     "grade_rank": 259
   },
-  "53": {
-    "rank": 53,
+  "70": {
+    "rank": 70,
     "clan_name": "美食殿堂",
     "leader_name": "佑树",
     "damage": 1740400000,
     "member_num": 4,
     "grade_rank": 3225
   },
-  "54": {
-    "rank": 54,
+  "71": {
+    "rank": 71,
     "clan_name": "清瑶",
     "leader_name": "真针",
     "damage": 1740400000,
     "member_num": 29,
     "grade_rank": 746
   },
-  "55": {
-    "rank": 55,
+  "72": {
+    "rank": 72,
     "clan_name": "天色天魔天彼芳",
     "leader_name": "轻星耀",
     "damage": 1740400000,
     "member_num": 30,
     "grade_rank": 146
   },
-  "56": {
-    "rank": 56,
+  "73": {
+    "rank": 73,
     "clan_name": "画萌公主连结社",
     "leader_name": "猫猫头",
     "damage": 1740400000,
     "member_num": 30,
     "grade_rank": 632
   },
-  "57": {
-    "rank": 57,
-    "clan_name": "==",
-    "leader_name": "=",
-    "damage": 1740400000,
-    "member_num": 25,
-    "grade_rank": 973
-  },
-  "58": {
-    "rank": 58,
+  "74": {
+    "rank": 74,
     "clan_name": "三十个幸运儿",
     "leader_name": "阳春白雪",
     "damage": 1729600000,
     "member_num": 29,
     "grade_rank": 672
   },
-  "59": {
-    "rank": 59,
+  "75": {
+    "rank": 75,
     "clan_name": "牌面",
     "leader_name": "kagami",
     "damage": 1729600000,
     "member_num": 30,
     "grade_rank": 413
   },
-  "60": {
-    "rank": 60,
-    "clan_name": "冰川极光.Solar",
-    "leader_name": "星白极光",
-    "damage": 1714400000,
+  "76": {
+    "rank": 76,
+    "clan_name": "共此星月光",
+    "leader_name": "艾瑞多拉",
+    "damage": 1729600000,
     "member_num": 30,
-    "grade_rank": 144
+    "grade_rank": 30
   },
-  "61": {
-    "rank": 61,
+  "77": {
+    "rank": 77,
+    "clan_name": "至圣三者",
+    "leader_name": "╰✿╮。会长美九",
+    "damage": 1724800000,
+    "member_num": 30,
+    "grade_rank": 617
+  },
+  "78": {
+    "rank": 78,
     "clan_name": "小团子家族～",
     "leader_name": "小布丁～",
     "damage": 1714400000,
     "member_num": 28,
     "grade_rank": 853
   },
-  "62": {
-    "rank": 62,
+  "79": {
+    "rank": 79,
     "clan_name": "樱花庄的拔刀斋",
     "leader_name": "@远野志贵（在挖）",
     "damage": 1714000000,
     "member_num": 30,
     "grade_rank": 531
   },
-  "63": {
-    "rank": 63,
+  "80": {
+    "rank": 80,
     "clan_name": "伤心瓜瓜头",
     "leader_name": "黄瓜御姐萝li控 8",
     "damage": 1711200000,
     "member_num": 30,
     "grade_rank": 272
   },
-  "64": {
-    "rank": 64,
+  "81": {
+    "rank": 81,
     "clan_name": "乞力马扎罗山下的欧皇",
     "leader_name": "佐伯沙弥香",
     "damage": 1711200000,
     "member_num": 30,
     "grade_rank": 618
   },
-  "65": {
-    "rank": 65,
-    "clan_name": "茜美美同好会",
-    "leader_name": "天赐的欧洲海豹",
-    "damage": 1709600000,
+  "82": {
+    "rank": 82,
+    "clan_name": "忠义无双 ！卡利班！",
+    "leader_name": "starlight",
+    "damage": 1711200000,
     "member_num": 30,
-    "grade_rank": 177
+    "grade_rank": 408
   },
-  "66": {
-    "rank": 66,
-    "clan_name": "珂朵莉的帽子",
-    "leader_name": "希洛",
-    "damage": 1698800000,
+  "83": {
+    "rank": 83,
+    "clan_name": "一键山雏",
+    "leader_name": "紫电一闪",
+    "damage": 1703600000,
     "member_num": 30,
-    "grade_rank": 56
+    "grade_rank": 50
   },
-  "67": {
-    "rank": 67,
+  "84": {
+    "rank": 84,
     "clan_name": "紫苑",
     "leader_name": "符华",
     "damage": 1689600000,
     "member_num": 30,
     "grade_rank": 569
   },
-  "68": {
-    "rank": 68,
+  "85": {
+    "rank": 85,
     "clan_name": "魔法使之森",
     "leader_name": "浙江刘德华",
     "damage": 1689600000,
     "member_num": 30,
     "grade_rank": 555
   },
-  "69": {
-    "rank": 69,
+  "86": {
+    "rank": 86,
     "clan_name": "养老院",
     "leader_name": "千羽",
     "damage": 1689600000,
     "member_num": 27,
     "grade_rank": 1583
   },
-  "70": {
-    "rank": 70,
-    "clan_name": "凯露保护协会",
-    "leader_name": "Saki",
-    "damage": 1659200000,
-    "member_num": 30,
-    "grade_rank": 12
+  "87": {
+    "rank": 87,
+    "clan_name": "咸鱼の天堂",
+    "leader_name": "转生狗尼禄",
+    "damage": 1689600000,
+    "member_num": 29,
+    "grade_rank": 894
   },
-  "71": {
-    "rank": 71,
+  "88": {
+    "rank": 88,
+    "clan_name": "花之御所",
+    "leader_name": "LEONBRIGHT",
+    "damage": 1685200000,
+    "member_num": 30,
+    "grade_rank": 115
+  },
+  "89": {
+    "rank": 89,
+    "clan_name": "喵可莉的兔玩偶",
+    "leader_name": "米雅-露娜-堤娅穆",
+    "damage": 1659200000,
+    "member_num": 29,
+    "grade_rank": 924
+  },
+  "90": {
+    "rank": 90,
     "clan_name": "响彻未来39s",
     "leader_name": "爱小彤",
     "damage": 1658800000,
     "member_num": 30,
     "grade_rank": 414
   },
-  "72": {
-    "rank": 72,
+  "91": {
+    "rank": 91,
+    "clan_name": "冰川极光.Blue",
+    "leader_name": "冰川极光",
+    "damage": 1658800000,
+    "member_num": 30,
+    "grade_rank": 23
+  },
+  "92": {
+    "rank": 92,
     "clan_name": "贤来无逝",
     "leader_name": "#光属性魔法咲恋#",
     "damage": 1645200000,
     "member_num": 29,
     "grade_rank": 1007
   },
-  "73": {
-    "rank": 73,
+  "93": {
+    "rank": 93,
+    "clan_name": "好朋友社",
+    "leader_name": "安卡希雅",
+    "damage": 1643600000,
+    "member_num": 30,
+    "grade_rank": 57
+  },
+  "94": {
+    "rank": 94,
+    "clan_name": "吃货团",
+    "leader_name": "樱贝贝",
+    "damage": 1643600000,
+    "member_num": 30,
+    "grade_rank": 117
+  },
+  "95": {
+    "rank": 95,
+    "clan_name": "樱高轻音部",
+    "leader_name": "秦卡依",
+    "damage": 1643600000,
+    "member_num": 22,
+    "grade_rank": 2008
+  },
+  "96": {
+    "rank": 96,
     "clan_name": "养老协会233",
     "leader_name": "权权",
     "damage": 1629600000,
     "member_num": 30,
     "grade_rank": 89
   },
-  "74": {
-    "rank": 74,
+  "97": {
+    "rank": 97,
     "clan_name": "摆烂王",
     "leader_name": "狐狸是我的",
     "damage": 1591200000,
     "member_num": 30,
     "grade_rank": 1720
   },
-  "75": {
-    "rank": 75,
-    "clan_name": "狂气侵染的不思议国",
-    "leader_name": "珂学家",
+  "98": {
+    "rank": 98,
+    "clan_name": "摆烂公会",
+    "leader_name": "DOYO",
     "damage": 1589600000,
-    "member_num": 28,
-    "grade_rank": 929
+    "member_num": 13,
+    "grade_rank": 1975
   },
-  "76": {
-    "rank": 76,
-    "clan_name": "忠义无双 ！卡利班！",
-    "leader_name": "starlight",
+  "99": {
+    "rank": 99,
+    "clan_name": "忒修斯原味鸡",
+    "leader_name": "喵≮优花梨≯喵",
+    "damage": 1574000000,
+    "member_num": 30,
+    "grade_rank": 25
+  },
+  "100": {
+    "rank": 100,
+    "clan_name": "三分听雨/七分思",
+    "leader_name": "欧诺弥亚",
     "damage": 1560400000,
     "member_num": 30,
-    "grade_rank": 408
+    "grade_rank": 152
   },
-  "77": {
-    "rank": 77,
+  "101": {
+    "rank": 101,
     "clan_name": "不滅的王团",
     "leader_name": "東沐D0mP1e",
     "damage": 1549600000,
     "member_num": 30,
     "grade_rank": 267
   },
-  "78": {
-    "rank": 78,
-    "clan_name": "喵可莉的兔玩偶",
-    "leader_name": "米雅-露娜-堤娅穆",
-    "damage": 1534400000,
-    "member_num": 29,
-    "grade_rank": 924
-  },
-  "79": {
-    "rank": 79,
-    "clan_name": "至圣三者",
-    "leader_name": "╰✿╮。会长美九",
-    "damage": 1506400000,
+  "102": {
+    "rank": 102,
+    "clan_name": "烧麦保护协会",
+    "leader_name": "Kano晓麦",
+    "damage": 1549600000,
     "member_num": 30,
-    "grade_rank": 617
+    "grade_rank": 217
   },
-  "80": {
-    "rank": 80,
-    "clan_name": "猫窝ReVange",
-    "leader_name": "玲心",
-    "damage": 1425200000,
-    "member_num": 29,
-    "grade_rank": 367
+  "103": {
+    "rank": 103,
+    "clan_name": "萌域征服者",
+    "leader_name": "巫师巫师巫",
+    "damage": 1492800000,
+    "member_num": 30,
+    "grade_rank": 84
   },
-  "81": {
-    "rank": 81,
+  "104": {
+    "rank": 104,
+    "clan_name": "零点酒吧",
+    "leader_name": "55",
+    "damage": 1480400000,
+    "member_num": 23,
+    "grade_rank": 824
+  },
+  "105": {
+    "rank": 105,
     "clan_name": "[b]咕 嚕 靈 波",
     "leader_name": "天神院飒",
     "damage": 1409600000,
     "member_num": 30,
     "grade_rank": 337
   },
-  "82": {
-    "rank": 82,
+  "106": {
+    "rank": 106,
     "clan_name": "终末之时",
     "leader_name": "和泉纱雾",
     "damage": 1409600000,
     "member_num": 30,
     "grade_rank": 307
   },
-  "83": {
-    "rank": 83,
+  "107": {
+    "rank": 107,
+    "clan_name": "暴击春黑的露娜酱",
+    "leader_name": "半音",
+    "damage": 1409600000,
+    "member_num": 30,
+    "grade_rank": 236
+  },
+  "108": {
+    "rank": 108,
+    "clan_name": "慢生活慢游戏",
+    "leader_name": "九方小涵子",
+    "damage": 1409600000,
+    "member_num": 8,
+    "grade_rank": 3340
+  },
+  "109": {
+    "rank": 109,
+    "clan_name": "冰川极光.Red",
+    "leader_name": "星海极光",
+    "damage": 1409600000,
+    "member_num": 30,
+    "grade_rank": 688
+  },
+  "110": {
+    "rank": 110,
+    "clan_name": "泡泡茶壶！",
+    "leader_name": "星空宁（挖矿ing",
+    "damage": 1409600000,
+    "member_num": 30,
+    "grade_rank": 123
+  },
+  "111": {
+    "rank": 111,
+    "clan_name": "冰川极光.Azure",
+    "leader_name": "星月极光",
+    "damage": 1380400000,
+    "member_num": 30,
+    "grade_rank": 107
+  },
+  "112": {
+    "rank": 112,
+    "clan_name": "养老咸鱼",
+    "leader_name": "白白",
+    "damage": 1370232664,
+    "member_num": 10,
+    "grade_rank": 2068
+  },
+  "113": {
+    "rank": 113,
     "clan_name": "老二次元聚集地",
     "leader_name": "Ring",
     "damage": 1366400000,
     "member_num": 30,
     "grade_rank": 199
   },
-  "84": {
-    "rank": 84,
-    "clan_name": "忒修斯原味鸡",
-    "leader_name": "喵≮优花梨≯喵",
+  "114": {
+    "rank": 114,
+    "clan_name": "我一定也能出的",
+    "leader_name": "雪飞",
     "damage": 1355600000,
     "member_num": 30,
-    "grade_rank": 25
+    "grade_rank": 131
   },
-  "85": {
-    "rank": 85,
-    "clan_name": "最终天堂",
-    "leader_name": "29号技师",
+  "115": {
+    "rank": 115,
+    "clan_name": "梦栖之地",
+    "leader_name": "佩可莉姆",
     "damage": 1355600000,
-    "member_num": 30,
-    "grade_rank": 148
+    "member_num": 29,
+    "grade_rank": 416
   },
-  "86": {
-    "rank": 86,
-    "clan_name": "好朋友社",
-    "leader_name": "安卡希雅",
-    "damage": 1354400000,
-    "member_num": 30,
-    "grade_rank": 57
-  },
-  "87": {
-    "rank": 87,
+  "116": {
+    "rank": 116,
     "clan_name": "喵的喵窝",
     "leader_name": "梓喵不打酱油",
     "damage": 1340400000,
     "member_num": 30,
     "grade_rank": 305
   },
-  "88": {
-    "rank": 88,
+  "117": {
+    "rank": 117,
+    "clan_name": "金辉恋曲四重奏",
+    "leader_name": "[b]梦梦贝利雅",
+    "damage": 1326400000,
+    "member_num": 30,
+    "grade_rank": 104
+  },
+  "118": {
+    "rank": 118,
+    "clan_name": "迦南之心",
+    "leader_name": "十月",
+    "damage": 1326400000,
+    "member_num": 29,
+    "grade_rank": 276
+  },
+  "119": {
+    "rank": 119,
+    "clan_name": "比尔吉沃特",
+    "leader_name": "oyzl",
+    "damage": 1315600000,
+    "member_num": 30,
+    "grade_rank": 127
+  },
+  "120": {
+    "rank": 120,
+    "clan_name": "神乐mea超绝焊接",
+    "leader_name": "晓晓神|黑猫井长",
+    "damage": 1315600000,
+    "member_num": 29,
+    "grade_rank": 449
+  },
+  "121": {
+    "rank": 121,
     "clan_name": "星之所愿",
     "leader_name": "独行",
     "damage": 1314000000,
     "member_num": 30,
     "grade_rank": 52
   },
-  "89": {
-    "rank": 89,
-    "clan_name": "L.B.",
-    "leader_name": "青空架夜",
-    "damage": 1300400000,
-    "member_num": 30,
-    "grade_rank": 137
-  },
-  "90": {
-    "rank": 90,
+  "122": {
+    "rank": 122,
     "clan_name": "小四和大枫树",
     "leader_name": "四糸乃控5",
     "damage": 1300400000,
     "member_num": 30,
     "grade_rank": 120
   },
-  "91": {
-    "rank": 91,
+  "123": {
+    "rank": 123,
     "clan_name": "上流丶少女幻葬",
     "leader_name": "艾尔芬",
     "damage": 1300400000,
     "member_num": 30,
     "grade_rank": 159
   },
-  "92": {
-    "rank": 92,
-    "clan_name": "马赞娜的冬天",
-    "leader_name": "怜",
+  "124": {
+    "rank": 124,
+    "clan_name": "小小甜心～猫咪很可怕",
+    "leader_name": "孑孓",
     "damage": 1300400000,
     "member_num": 30,
-    "grade_rank": 268
+    "grade_rank": 40
   },
-  "93": {
-    "rank": 93,
-    "clan_name": "妮可牧场",
-    "leader_name": "悠祈天青",
+  "125": {
+    "rank": 125,
+    "clan_name": "苍穹的回忆",
+    "leader_name": "Takigawa",
     "damage": 1300400000,
     "member_num": 30,
-    "grade_rank": 173
+    "grade_rank": 94
   },
-  "94": {
-    "rank": 94,
+  "126": {
+    "rank": 126,
     "clan_name": "春田花花董事会",
     "leader_name": "夜.镆.",
     "damage": 1285200000,
     "member_num": 30,
     "grade_rank": 98
   },
-  "95": {
-    "rank": 95,
-    "clan_name": "星落香澄",
-    "leader_name": "雾原霞",
-    "damage": 1284800000,
-    "member_num": 30,
-    "grade_rank": 83
-  },
-  "96": {
-    "rank": 96,
+  "127": {
+    "rank": 127,
     "clan_name": "休闲养老中心",
     "leader_name": "非洲之神",
     "damage": 1284800000,
     "member_num": 30,
     "grade_rank": 224
   },
-  "97": {
-    "rank": 97,
+  "128": {
+    "rank": 128,
     "clan_name": "碧蓝航线",
     "leader_name": "南小鸟",
     "damage": 1284800000,
     "member_num": 30,
     "grade_rank": 69
   },
-  "98": {
-    "rank": 98,
-    "clan_name": "养老咸鱼",
-    "leader_name": "白白",
+  "129": {
+    "rank": 129,
+    "clan_name": "笹木竹业",
+    "leader_name": "Aly",
     "damage": 1284800000,
-    "member_num": 10,
-    "grade_rank": 2068
+    "member_num": 30,
+    "grade_rank": 190
   },
-  "99": {
-    "rank": 99,
+  "130": {
+    "rank": 130,
+    "clan_name": "欧狗保护协会",
+    "leader_name": "十二夜 怎么又要会战",
+    "damage": 1284800000,
+    "member_num": 30,
+    "grade_rank": 111
+  },
+  "131": {
+    "rank": 131,
+    "clan_name": "SOX团丶美食茶会",
+    "leader_name": "陌上key",
+    "damage": 1284800000,
+    "member_num": 30,
+    "grade_rank": 26
+  },
+  "132": {
+    "rank": 132,
+    "clan_name": "明曰指定-碧蓝连接",
+    "leader_name": "风随明月去",
+    "damage": 1284800000,
+    "member_num": 26,
+    "grade_rank": 1180
+  },
+  "133": {
+    "rank": 133,
     "clan_name": "风蓝养老院",
     "leader_name": "开摆三刀睡饱饱（",
     "damage": 1269600000,
     "member_num": 30,
     "grade_rank": 157
   },
-  "100": {
-    "rank": 100,
-    "clan_name": "花之御所",
-    "leader_name": "LEONBRIGHT",
-    "damage": 1269600000,
-    "member_num": 30,
-    "grade_rank": 115
-  },
-  "101": {
-    "rank": 101,
+  "134": {
+    "rank": 134,
     "clan_name": "NOD梦游会",
     "leader_name": "小狐狸",
     "damage": 1258800000,
     "member_num": 30,
     "grade_rank": 125
   },
-  "102": {
-    "rank": 102,
-    "clan_name": "共此星月光",
-    "leader_name": "艾瑞多拉",
-    "damage": 1258800000,
-    "member_num": 30,
-    "grade_rank": 30
-  },
-  "103": {
-    "rank": 103,
+  "135": {
+    "rank": 135,
     "clan_name": "遇到困难摆大烂",
     "leader_name": "凯露酱小天使",
     "damage": 1255600000,
     "member_num": 29,
     "grade_rank": 362
   },
-  "104": {
-    "rank": 104,
-    "clan_name": "泡泡茶壶！",
-    "leader_name": "星空宁（挖矿ing",
-    "damage": 1229600000,
-    "member_num": 30,
-    "grade_rank": 123
-  },
-  "105": {
-    "rank": 105,
+  "136": {
+    "rank": 136,
     "clan_name": "闪光奇迹",
     "leader_name": "影梦蝶（12",
     "damage": 1229600000,
     "member_num": 30,
     "grade_rank": 44
   },
-  "106": {
-    "rank": 106,
-    "clan_name": "冰川极光.Blue",
-    "leader_name": "冰川极光",
-    "damage": 1203200000,
+  "137": {
+    "rank": 137,
+    "clan_name": "异次元小卖部",
+    "leader_name": "ziheng0。0",
+    "damage": 1229600000,
     "member_num": 30,
-    "grade_rank": 23
+    "grade_rank": 211
   },
-  "107": {
-    "rank": 107,
+  "138": {
+    "rank": 138,
+    "clan_name": "葉桜之歌",
+    "leader_name": "Violet",
+    "damage": 1228000000,
+    "member_num": 30,
+    "grade_rank": 66
+  },
+  "139": {
+    "rank": 139,
     "clan_name": "超自然研究社",
     "leader_name": "绫地宁宁",
     "damage": 1198800000,
     "member_num": 30,
     "grade_rank": 72
   },
-  "108": {
-    "rank": 108,
-    "clan_name": "比尔吉沃特",
-    "leader_name": "oyzl",
+  "140": {
+    "rank": 140,
+    "clan_name": "火雾战士布丁",
+    "leader_name": "托尼",
+    "damage": 1191200000,
+    "member_num": 27,
+    "grade_rank": 1021
+  },
+  "141": {
+    "rank": 141,
+    "clan_name": "圣域星辰十字军",
+    "leader_name": "风痕",
     "damage": 1175600000,
     "member_num": 30,
-    "grade_rank": 127
+    "grade_rank": 75
   },
-  "109": {
-    "rank": 109,
+  "142": {
+    "rank": 142,
     "clan_name": "星途",
     "leader_name": "胖摆3号",
     "damage": 1172800000,
     "member_num": 30,
     "grade_rank": 165
   },
-  "110": {
-    "rank": 110,
-    "clan_name": "吃货团",
-    "leader_name": "樱贝贝",
-    "damage": 1172800000,
-    "member_num": 30,
-    "grade_rank": 117
+  "143": {
+    "rank": 143,
+    "clan_name": "可能随缘但不休闲",
+    "leader_name": "Sefthy战斗督导",
+    "damage": 1160000000,
+    "member_num": 25,
+    "grade_rank": 1171
   },
-  "111": {
-    "rank": 111,
+  "144": {
+    "rank": 144,
     "clan_name": "接头少女与臭鼬娘",
     "leader_name": "扶她奶茶",
     "damage": 1149600000,
     "member_num": 30,
     "grade_rank": 216
   },
-  "112": {
-    "rank": 112,
-    "clan_name": "一键山雏",
-    "leader_name": "紫电一闪",
-    "damage": 1118800000,
+  "145": {
+    "rank": 145,
+    "clan_name": "水银灯",
+    "leader_name": "Rikka（）",
+    "damage": 1149600000,
     "member_num": 30,
-    "grade_rank": 50
+    "grade_rank": 519
   },
-  "113": {
-    "rank": 113,
+  "146": {
+    "rank": 146,
+    "clan_name": "上流丶开始的早睡生活",
+    "leader_name": "錵",
+    "damage": 1134000000,
+    "member_num": 30,
+    "grade_rank": 139
+  },
+  "147": {
+    "rank": 147,
+    "clan_name": "REDCHERISH",
+    "leader_name": "白羽",
+    "damage": 1120400000,
+    "member_num": 26,
+    "grade_rank": 713
+  },
+  "148": {
+    "rank": 148,
     "clan_name": "故里醉长安",
     "leader_name": "落星无痕",
     "damage": 1108000000,
     "member_num": 25,
     "grade_rank": 2430
   },
-  "114": {
-    "rank": 114,
+  "149": {
+    "rank": 149,
+    "clan_name": "兔子窝",
+    "leader_name": "幽灵",
+    "damage": 1063600000,
+    "member_num": 30,
+    "grade_rank": 96
+  },
+  "150": {
+    "rank": 150,
     "clan_name": "兰der索尔养鸽场",
     "leader_name": "小路bsr",
     "damage": 1051200000,
     "member_num": 30,
     "grade_rank": 20
   },
-  "115": {
-    "rank": 115,
+  "151": {
+    "rank": 151,
+    "clan_name": "公主们的午茶会",
+    "leader_name": "禽大兽",
+    "damage": 1050800000,
+    "member_num": 28,
+    "grade_rank": 1104
+  },
+  "152": {
+    "rank": 152,
     "clan_name": "半夏琉璃",
     "leader_name": "冰荣酱@",
     "damage": 1048000000,
     "member_num": 30,
     "grade_rank": 68
   },
-  "116": {
-    "rank": 116,
-    "clan_name": "60年目东方裁判",
-    "leader_name": "魔术猪",
+  "153": {
+    "rank": 153,
+    "clan_name": "ero公主焊接",
+    "leader_name": "夹心酱",
     "damage": 1035600000,
     "member_num": 30,
-    "grade_rank": 133
+    "grade_rank": 142
   },
-  "117": {
-    "rank": 117,
-    "clan_name": "小仓唯应援协会",
-    "leader_name": "小曜",
+  "154": {
+    "rank": 154,
+    "clan_name": "结月",
+    "leader_name": "梦想天生",
+    "damage": 1020400000,
+    "member_num": 18,
+    "grade_rank": 5087
+  },
+  "155": {
+    "rank": 155,
+    "clan_name": "寄意寒星",
+    "leader_name": "神無月朔夜",
     "damage": 994000000,
-    "member_num": 29,
-    "grade_rank": 229
+    "member_num": 24,
+    "grade_rank": 1512
   },
-  "118": {
-    "rank": 118,
+  "156": {
+    "rank": 156,
+    "clan_name": "二次元交流部",
+    "leader_name": "祖宗",
+    "damage": 980400000,
+    "member_num": 29,
+    "grade_rank": 1030
+  },
+  "157": {
+    "rank": 157,
     "clan_name": "松冈汉堡",
     "leader_name": "凝冰",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 1067
   },
-  "119": {
-    "rank": 119,
+  "158": {
+    "rank": 158,
     "clan_name": "休闲游戏，不氪不肝",
     "leader_name": "一个大菠萝",
     "damage": 941600000,
     "member_num": 25,
     "grade_rank": 1346
   },
-  "120": {
-    "rank": 120,
+  "159": {
+    "rank": 159,
     "clan_name": "可可萝可可爱",
     "leader_name": "吉良吉影",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 2233
   },
-  "121": {
-    "rank": 121,
+  "160": {
+    "rank": 160,
     "clan_name": "葵桑好吃吗？",
     "leader_name": "火愚夜",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 122
   },
-  "122": {
-    "rank": 122,
+  "161": {
+    "rank": 161,
     "clan_name": "五期团的梨花",
     "leader_name": "花花（回位借过）",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 844
   },
-  "123": {
-    "rank": 123,
-    "clan_name": "火雾战士布丁",
-    "leader_name": "托尼",
-    "damage": 941600000,
-    "member_num": 27,
-    "grade_rank": 1021
-  },
-  "124": {
-    "rank": 124,
+  "162": {
+    "rank": 162,
     "clan_name": "JUMP",
     "leader_name": "艾希",
     "damage": 941600000,
     "member_num": 29,
     "grade_rank": 321
   },
-  "125": {
-    "rank": 125,
+  "163": {
+    "rank": 163,
     "clan_name": "咸鱼栖息地",
     "leader_name": "铃音",
     "damage": 941600000,
     "member_num": 25,
     "grade_rank": 748
   },
-  "126": {
-    "rank": 126,
+  "164": {
+    "rank": 164,
     "clan_name": "scdh",
     "leader_name": "石沉大海（已斩杀",
     "damage": 941600000,
     "member_num": 2,
     "grade_rank": 4390
   },
-  "127": {
-    "rank": 127,
+  "165": {
+    "rank": 165,
     "clan_name": "兰德索尔咸鱼会",
     "leader_name": "黑化咸鱼王",
     "damage": 941600000,
     "member_num": 27,
     "grade_rank": 871
   },
-  "128": {
-    "rank": 128,
-    "clan_name": "明曰指定-碧蓝连接",
-    "leader_name": "风随明月去",
-    "damage": 941600000,
-    "member_num": 26,
-    "grade_rank": 1180
-  },
-  "129": {
-    "rank": 129,
+  "166": {
+    "rank": 166,
     "clan_name": "咸鱼养老团",
     "leader_name": "雪红尘",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 2241
   },
-  "130": {
-    "rank": 130,
+  "167": {
+    "rank": 167,
     "clan_name": "雾原侦探事务所",
     "leader_name": "不装水的瓶子",
     "damage": 941600000,
     "member_num": 9,
     "grade_rank": 3776
   },
-  "131": {
-    "rank": 131,
+  "168": {
+    "rank": 168,
     "clan_name": "梵蒂冈",
     "leader_name": "欧洲人",
     "damage": 941600000,
     "member_num": 23,
     "grade_rank": 2763
   },
-  "132": {
-    "rank": 132,
+  "169": {
+    "rank": 169,
     "clan_name": "91哥布林传媒",
     "leader_name": "一仰化叹",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 103
   },
-  "133": {
-    "rank": 133,
+  "170": {
+    "rank": 170,
     "clan_name": "咸鱼聚集地",
     "leader_name": "优妮先辈天下第一",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 597
   },
-  "134": {
-    "rank": 134,
+  "171": {
+    "rank": 171,
     "clan_name": "养老院",
     "leader_name": "RUA",
     "damage": 941600000,
     "member_num": 16,
     "grade_rank": 2455
   },
-  "135": {
-    "rank": 135,
+  "172": {
+    "rank": 172,
     "clan_name": "Clannad",
     "leader_name": "面档老板",
     "damage": 941600000,
     "member_num": 25,
     "grade_rank": 2393
   },
-  "136": {
-    "rank": 136,
+  "173": {
+    "rank": 173,
     "clan_name": "樱才樱晴樱绮梦",
     "leader_name": "卯之花伴音",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 118
   },
-  "137": {
-    "rank": 137,
+  "174": {
+    "rank": 174,
     "clan_name": "光之审判局",
     "leader_name": "微光如沫",
     "damage": 941600000,
     "member_num": 17,
     "grade_rank": 1172
   },
-  "138": {
-    "rank": 138,
+  "175": {
+    "rank": 175,
     "clan_name": "BYD",
     "leader_name": "光夜",
     "damage": 941600000,
     "member_num": 1,
     "grade_rank": 5125
   },
-  "139": {
-    "rank": 139,
+  "176": {
+    "rank": 176,
     "clan_name": "Clannad",
     "leader_name": "咸鱼梦蝶",
     "damage": 941600000,
     "member_num": 12,
     "grade_rank": 4421
   },
-  "140": {
-    "rank": 140,
+  "177": {
+    "rank": 177,
     "clan_name": "游荡者的茶会zero",
     "leader_name": "tpaccidd",
     "damage": 941600000,
     "member_num": 18,
     "grade_rank": 1895
   },
-  "141": {
-    "rank": 141,
+  "178": {
+    "rank": 178,
     "clan_name": "伯利恒之星",
     "leader_name": "爱好是睡觉",
     "damage": 941600000,
     "member_num": 16,
     "grade_rank": 1742
   },
-  "142": {
-    "rank": 142,
+  "179": {
+    "rank": 179,
     "clan_name": "铁华团一下饭的会长",
     "leader_name": "Yan(綄美的幸福)",
     "damage": 941600000,
     "member_num": 29,
     "grade_rank": 2174
   },
-  "143": {
-    "rank": 143,
+  "180": {
+    "rank": 180,
     "clan_name": "养老型公主骑士",
     "leader_name": "裁冰",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 160
   },
-  "144": {
-    "rank": 144,
+  "181": {
+    "rank": 181,
     "clan_name": "请问要来点咸鱼吗？",
     "leader_name": "暗雪",
     "damage": 941600000,
     "member_num": 27,
     "grade_rank": 3656
   },
-  "145": {
-    "rank": 145,
+  "182": {
+    "rank": 182,
     "clan_name": "孤者",
     "leader_name": "夜柒月",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 2407
   },
-  "146": {
-    "rank": 146,
+  "183": {
+    "rank": 183,
     "clan_name": "凯露酱养殖基地",
     "leader_name": "星辰",
     "damage": 941600000,
     "member_num": 22,
     "grade_rank": 1337
   },
-  "147": {
-    "rank": 147,
+  "184": {
+    "rank": 184,
     "clan_name": "小山头村大枫树",
     "leader_name": "Joker",
     "damage": 941600000,
     "member_num": 23,
     "grade_rank": 1187
   },
-  "148": {
-    "rank": 148,
+  "185": {
+    "rank": 185,
     "clan_name": "骑士君头发保护协会",
     "leader_name": "上坂堇",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 1942
   },
-  "149": {
-    "rank": 149,
+  "186": {
+    "rank": 186,
     "clan_name": "这也在计算之中吗",
     "leader_name": "Comic丶鸢",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 429
   },
-  "150": {
-    "rank": 150,
+  "187": {
+    "rank": 187,
     "clan_name": "陌上云烟",
     "leader_name": "噜噜噜",
     "damage": 941600000,
     "member_num": 7,
     "grade_rank": 4273
   },
-  "151": {
-    "rank": 151,
+  "188": {
+    "rank": 188,
     "clan_name": "甜心乐园",
     "leader_name": "逆光",
     "damage": 941600000,
     "member_num": 27,
     "grade_rank": 1237
   },
-  "152": {
-    "rank": 152,
+  "189": {
+    "rank": 189,
     "clan_name": "对魔忍群",
     "leader_name": "一只慵懒的猫",
     "damage": 941600000,
     "member_num": 25,
     "grade_rank": 1149
   },
-  "153": {
-    "rank": 153,
+  "190": {
+    "rank": 190,
     "clan_name": "The World",
     "leader_name": "某一个人",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 603
   },
-  "154": {
-    "rank": 154,
+  "191": {
+    "rank": 191,
     "clan_name": "神罗公司",
     "leader_name": "好轴我抄",
     "damage": 941600000,
     "member_num": 28,
     "grade_rank": 796
   },
-  "155": {
-    "rank": 155,
+  "192": {
+    "rank": 192,
     "clan_name": "水溅跃",
     "leader_name": "梦璃咕不咕",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 65
   },
-  "156": {
-    "rank": 156,
+  "193": {
+    "rank": 193,
     "clan_name": "萌新收容所",
     "leader_name": "为世界上所有的美好而",
     "damage": 941600000,
     "member_num": 25,
     "grade_rank": 2896
   },
-  "157": {
-    "rank": 157,
+  "194": {
+    "rank": 194,
     "clan_name": "咸鱼行会",
     "leader_name": "江雪月落",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 4418
   },
-  "158": {
-    "rank": 158,
+  "195": {
+    "rank": 195,
     "clan_name": "世界树",
     "leader_name": "岸边御前",
     "damage": 941600000,
     "member_num": 15,
     "grade_rank": 5335
   },
-  "159": {
-    "rank": 159,
+  "196": {
+    "rank": 196,
     "clan_name": "秀知院学园学生会",
     "leader_name": "怀瑾",
     "damage": 941600000,
     "member_num": 26,
     "grade_rank": 1403
   },
-  "160": {
-    "rank": 160,
+  "197": {
+    "rank": 197,
     "clan_name": "兰德索尔图图协会",
     "leader_name": "暗光",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 490
   },
-  "161": {
-    "rank": 161,
+  "198": {
+    "rank": 198,
     "clan_name": "兰德索尔方舟骑士团",
     "leader_name": "zero",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 419
   },
-  "162": {
-    "rank": 162,
+  "199": {
+    "rank": 199,
     "clan_name": "大枫树",
     "leader_name": "若寒天",
     "damage": 941600000,
     "member_num": 29,
     "grade_rank": 766
   },
-  "163": {
-    "rank": 163,
-    "clan_name": "公主们的午茶会",
-    "leader_name": "禽大兽",
-    "damage": 941600000,
-    "member_num": 28,
-    "grade_rank": 1104
-  },
-  "164": {
-    "rank": 164,
+  "200": {
+    "rank": 200,
     "clan_name": "咸鱼养不了老院",
     "leader_name": "啥时候有白si黑猫啊",
     "damage": 941600000,
     "member_num": 14,
     "grade_rank": 2137
   },
-  "165": {
-    "rank": 165,
+  "201": {
+    "rank": 201,
     "clan_name": "杆菌的摸鱼骑士团",
     "leader_name": "幻樱幽月",
     "damage": 941600000,
     "member_num": 19,
     "grade_rank": 1838
   },
-  "166": {
-    "rank": 166,
+  "202": {
+    "rank": 202,
     "clan_name": "接头霸王后援团",
     "leader_name": "优衣佑树",
     "damage": 941600000,
     "member_num": 23,
     "grade_rank": 1159
   },
-  "167": {
-    "rank": 167,
+  "203": {
+    "rank": 203,
     "clan_name": "Aquaplus",
     "leader_name": "水安夏",
     "damage": 941600000,
     "member_num": 24,
     "grade_rank": 1347
   },
-  "168": {
-    "rank": 168,
+  "204": {
+    "rank": 204,
     "clan_name": "莲白无垢影如华",
     "leader_name": "甘织玲奈子",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 784
   },
-  "169": {
-    "rank": 169,
+  "205": {
+    "rank": 205,
     "clan_name": "你真棒哦",
     "leader_name": "灵魂摆渡者",
     "damage": 941600000,
     "member_num": 5,
     "grade_rank": 0
   },
-  "170": {
-    "rank": 170,
+  "206": {
+    "rank": 206,
     "clan_name": "耳边风景",
     "leader_name": "Shuu1",
     "damage": 941600000,
     "member_num": 22,
     "grade_rank": 1181
   },
-  "171": {
-    "rank": 171,
+  "207": {
+    "rank": 207,
     "clan_name": "梨色公园茶会",
     "leader_name": "霜之哀伤",
     "damage": 941600000,
     "member_num": 24,
     "grade_rank": 1155
   },
-  "172": {
-    "rank": 172,
+  "208": {
+    "rank": 208,
     "clan_name": "真步真步教",
     "leader_name": "昵称",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 1753
   },
-  "173": {
-    "rank": 173,
+  "209": {
+    "rank": 209,
     "clan_name": "卡斯塔利亚敬老院",
     "leader_name": "A宅C魂G",
     "damage": 941600000,
     "member_num": 29,
     "grade_rank": 5856
   },
-  "174": {
-    "rank": 174,
+  "210": {
+    "rank": 210,
     "clan_name": "kk园区",
     "leader_name": "无定蓝皇",
     "damage": 941600000,
     "member_num": 26,
     "grade_rank": 4039
   },
-  "175": {
-    "rank": 175,
+  "211": {
+    "rank": 211,
     "clan_name": "隆德贝尔(招人)",
     "leader_name": "圣园未花的老公",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 782
   },
-  "176": {
-    "rank": 176,
+  "212": {
+    "rank": 212,
     "clan_name": "老咸鱼聚集地",
     "leader_name": "小鹿包dayo",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 607
   },
-  "177": {
-    "rank": 177,
+  "213": {
+    "rank": 213,
     "clan_name": "智障的后宫",
     "leader_name": "智障",
     "damage": 941600000,
     "member_num": 22,
     "grade_rank": 1903
   },
-  "178": {
-    "rank": 178,
+  "214": {
+    "rank": 214,
     "clan_name": "远东魔法午睡协会",
     "leader_name": "自动人偶狐白evol",
     "damage": 941600000,
     "member_num": 27,
     "grade_rank": 3291
   },
-  "179": {
-    "rank": 179,
+  "215": {
+    "rank": 215,
     "clan_name": "阿库娅小猪家族",
     "leader_name": "亚总",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 38
   },
-  "180": {
-    "rank": 180,
+  "216": {
+    "rank": 216,
     "clan_name": "聖黒猫骑士团",
     "leader_name": "昨夜",
     "damage": 941600000,
     "member_num": 30,
     "grade_rank": 1586
   },
-  "181": {
-    "rank": 181,
+  "217": {
+    "rank": 217,
     "clan_name": "宝石蝗虫",
     "leader_name": "沙孟海",
     "damage": 941600000,
     "member_num": 12,
     "grade_rank": 1496
   },
-  "182": {
-    "rank": 182,
-    "clan_name": "萌域征服者",
-    "leader_name": "巫师巫师巫",
-    "damage": 928000000,
-    "member_num": 30,
-    "grade_rank": 84
+  "218": {
+    "rank": 218,
+    "clan_name": "双星物语",
+    "leader_name": "L丶mit",
+    "damage": 941600000,
+    "member_num": 21,
+    "grade_rank": 946
   },
-  "183": {
-    "rank": 183,
+  "219": {
+    "rank": 219,
+    "clan_name": "红魔馆",
+    "leader_name": "trainer",
+    "damage": 941600000,
+    "member_num": 26,
+    "grade_rank": 3853
+  },
+  "220": {
+    "rank": 220,
+    "clan_name": "今天柳絮清完体力了吗",
+    "leader_name": "白栗栗",
+    "damage": 941600000,
+    "member_num": 29,
+    "grade_rank": 454
+  },
+  "221": {
+    "rank": 221,
+    "clan_name": "放课后的下午茶",
+    "leader_name": "冷心萌与白一澄",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 3004
+  },
+  "222": {
+    "rank": 222,
+    "clan_name": "燃烧军团",
+    "leader_name": "佑树",
+    "damage": 941600000,
+    "member_num": 19,
+    "grade_rank": 2445
+  },
+  "223": {
+    "rank": 223,
+    "clan_name": "小仓唯保护协会",
+    "leader_name": "太公望",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 5940
+  },
+  "224": {
+    "rank": 224,
+    "clan_name": "电焊厂",
+    "leader_name": "安洁莉卡",
+    "damage": 941600000,
+    "member_num": 27,
+    "grade_rank": 4149
+  },
+  "225": {
+    "rank": 225,
+    "clan_name": "GKD",
+    "leader_name": "[i]阿累",
+    "damage": 941600000,
+    "member_num": 16,
+    "grade_rank": 1302
+  },
+  "226": {
+    "rank": 226,
+    "clan_name": "人理续存保障机构",
+    "leader_name": "踏风归",
+    "damage": 941600000,
+    "member_num": 29,
+    "grade_rank": 1328
+  },
+  "227": {
+    "rank": 227,
+    "clan_name": "快乐摸鱼团",
+    "leader_name": "天河",
+    "damage": 941600000,
+    "member_num": 28,
+    "grade_rank": 1375
+  },
+  "228": {
+    "rank": 228,
+    "clan_name": "结城洋葱港",
+    "leader_name": "菜菜琳",
+    "damage": 941600000,
+    "member_num": 25,
+    "grade_rank": 836
+  },
+  "229": {
+    "rank": 229,
+    "clan_name": "咸鱼达人",
+    "leader_name": "还在挖矿球放过的佑树",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 3499
+  },
+  "230": {
+    "rank": 230,
+    "clan_name": "妈宝养老院",
+    "leader_name": "云烟",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 594
+  },
+  "231": {
+    "rank": 231,
+    "clan_name": "可妈天下第一",
+    "leader_name": "全班第七",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 2906
+  },
+  "232": {
+    "rank": 232,
+    "clan_name": "抽必领老婆们共姬会",
+    "leader_name": "杂鱼骑士又抽不到呀",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 1993
+  },
+  "233": {
+    "rank": 233,
+    "clan_name": "憨的樱花庄",
+    "leader_name": "小六",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 1679
+  },
+  "234": {
+    "rank": 234,
+    "clan_name": "北极光",
+    "leader_name": "二哈",
+    "damage": 941600000,
+    "member_num": 15,
+    "grade_rank": 1325
+  },
+  "235": {
+    "rank": 235,
+    "clan_name": "樱花工坊",
+    "leader_name": "Yuuki",
+    "damage": 941600000,
+    "member_num": 22,
+    "grade_rank": 2024
+  },
+  "236": {
+    "rank": 236,
+    "clan_name": "紫罗兰永恒花园",
+    "leader_name": "读新年大吉斯",
+    "damage": 941600000,
+    "member_num": 21,
+    "grade_rank": 4379
+  },
+  "237": {
+    "rank": 237,
+    "clan_name": "萌战吧骑士团三团",
+    "leader_name": "哥哥我要",
+    "damage": 941600000,
+    "member_num": 21,
+    "grade_rank": 2921
+  },
+  "238": {
+    "rank": 238,
+    "clan_name": "咸鱼工会",
+    "leader_name": "志鹏",
+    "damage": 941600000,
+    "member_num": 18,
+    "grade_rank": 1572
+  },
+  "239": {
+    "rank": 239,
+    "clan_name": "树海飙车公社",
+    "leader_name": "西洛尔",
+    "damage": 941600000,
+    "member_num": 14,
+    "grade_rank": 1474
+  },
+  "240": {
+    "rank": 240,
+    "clan_name": "游荡者之歌",
+    "leader_name": "幻想杀手曲",
+    "damage": 941600000,
+    "member_num": 26,
+    "grade_rank": 760
+  },
+  "241": {
+    "rank": 241,
+    "clan_name": "苍喵后宫联谊会",
+    "leader_name": "Aron",
+    "damage": 941600000,
+    "member_num": 7,
+    "grade_rank": 4440
+  },
+  "242": {
+    "rank": 242,
+    "clan_name": "博丽神社",
+    "leader_name": "黑武",
+    "damage": 941600000,
+    "member_num": 22,
+    "grade_rank": 1925
+  },
+  "243": {
+    "rank": 243,
+    "clan_name": "咸鱼的随波逐流",
+    "leader_name": "丛什么雨",
+    "damage": 941600000,
+    "member_num": 27,
+    "grade_rank": 1405
+  },
+  "244": {
+    "rank": 244,
+    "clan_name": "陌上花",
+    "leader_name": "爬爬爬P.A",
+    "damage": 941600000,
+    "member_num": 25,
+    "grade_rank": 3065
+  },
+  "245": {
+    "rank": 245,
+    "clan_name": "牛奶箱的盖子",
+    "leader_name": "阿芙乐尔（挖矿中）",
+    "damage": 941600000,
+    "member_num": 26,
+    "grade_rank": 2326
+  },
+  "246": {
+    "rank": 246,
+    "clan_name": "认真的咸鱼萌新部",
+    "leader_name": "伏斯维塔",
+    "damage": 941600000,
+    "member_num": 27,
+    "grade_rank": 2417
+  },
+  "247": {
+    "rank": 247,
+    "clan_name": "修仙界训练营",
+    "leader_name": "lovemilia ",
+    "damage": 941600000,
+    "member_num": 16,
+    "grade_rank": 2822
+  },
+  "248": {
+    "rank": 248,
+    "clan_name": "臭鼬连结研究协会",
+    "leader_name": "宮治老婆",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 559
+  },
+  "249": {
+    "rank": 249,
+    "clan_name": "蓝色三色堇",
+    "leader_name": "Keybord",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 48
+  },
+  "250": {
+    "rank": 250,
+    "clan_name": "为美好的世界献上爆炎",
+    "leader_name": "海滨",
+    "damage": 941600000,
+    "member_num": 10,
+    "grade_rank": 2289
+  },
+  "251": {
+    "rank": 251,
+    "clan_name": "Air",
+    "leader_name": "永恒的白夜",
+    "damage": 941600000,
+    "member_num": 29,
+    "grade_rank": 2063
+  },
+  "252": {
+    "rank": 252,
+    "clan_name": "听花语",
+    "leader_name": "向阳素描",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 37
+  },
+  "253": {
+    "rank": 253,
+    "clan_name": "小小甜心三合一",
+    "leader_name": "Kenny Rao",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 363
+  },
+  "254": {
+    "rank": 254,
+    "clan_name": "萌萌少女心",
+    "leader_name": "Franklin",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 611
+  },
+  "255": {
+    "rank": 255,
+    "clan_name": "养老公会",
+    "leader_name": "爱丽丝先生",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 2069
+  },
+  "256": {
+    "rank": 256,
+    "clan_name": "御伽银行",
+    "leader_name": "懒人1",
+    "damage": 941600000,
+    "member_num": 27,
+    "grade_rank": 2563
+  },
+  "257": {
+    "rank": 257,
+    "clan_name": "公主养老院",
+    "leader_name": "风雪七月花溅墨",
+    "damage": 941600000,
+    "member_num": 29,
+    "grade_rank": 4274
+  },
+  "258": {
+    "rank": 258,
+    "clan_name": "东方幻想乡",
+    "leader_name": "隐藏的勇者在挖矿",
+    "damage": 941600000,
+    "member_num": 30,
+    "grade_rank": 1145
+  },
+  "259": {
+    "rank": 259,
+    "clan_name": "玉石矿业",
+    "leader_name": "auto",
+    "damage": 941600000,
+    "member_num": 24,
+    "grade_rank": 835
+  },
+  "260": {
+    "rank": 260,
     "clan_name": "外婆的咸鱼湾",
     "leader_name": "大头",
     "damage": 926400000,
     "member_num": 22,
     "grade_rank": 1342
   },
-  "184": {
-    "rank": 184,
+  "261": {
+    "rank": 261,
     "clan_name": "幻想乡",
     "leader_name": "老徐520",
     "damage": 926400000,
     "member_num": 29,
     "grade_rank": 1084
   },
-  "185": {
-    "rank": 185,
+  "262": {
+    "rank": 262,
+    "clan_name": "星团",
+    "leader_name": "桥本环夜（振袖）",
+    "damage": 926400000,
+    "member_num": 27,
+    "grade_rank": 1188
+  },
+  "263": {
+    "rank": 263,
+    "clan_name": "牛展面食店",
+    "leader_name": "狗王",
+    "damage": 926400000,
+    "member_num": 30,
+    "grade_rank": 501
+  },
+  "264": {
+    "rank": 264,
+    "clan_name": "M盟帝国",
+    "leader_name": "辣鸡冰（2个都在挖求",
+    "damage": 926400000,
+    "member_num": 23,
+    "grade_rank": 1177
+  },
+  "265": {
+    "rank": 265,
+    "clan_name": "萨摩耶耶耶耶！",
+    "leader_name": "没错！我就是黑白",
+    "damage": 923200000,
+    "member_num": 30,
+    "grade_rank": 132
+  },
+  "266": {
+    "rank": 266,
     "clan_name": "旮旯给木",
     "leader_name": "秋月布丁 ",
     "damage": 911200000,
     "member_num": 26,
     "grade_rank": 1236
   },
-  "186": {
-    "rank": 186,
-    "clan_name": "结月",
-    "leader_name": "梦想天生",
-    "damage": 911200000,
-    "member_num": 18,
-    "grade_rank": 5087
-  },
-  "187": {
-    "rank": 187,
+  "267": {
+    "rank": 267,
     "clan_name": "铁血鲨鱼帮",
     "leader_name": "WJY",
     "damage": 911200000,
     "member_num": 30,
     "grade_rank": 701
   },
-  "188": {
-    "rank": 188,
+  "268": {
+    "rank": 268,
     "clan_name": "塔克蕾驻兰德索尔支部",
     "leader_name": "真白様",
     "damage": 911200000,
     "member_num": 29,
     "grade_rank": 1560
   },
-  "189": {
-    "rank": 189,
+  "269": {
+    "rank": 269,
+    "clan_name": "月夜的黑猫团",
+    "leader_name": "胖熊三十六",
+    "damage": 911200000,
+    "member_num": 30,
+    "grade_rank": 380
+  },
+  "270": {
+    "rank": 270,
+    "clan_name": "守夜人N.W.",
+    "leader_name": "七星碎月",
+    "damage": 911200000,
+    "member_num": 23,
+    "grade_rank": 2134
+  },
+  "271": {
+    "rank": 271,
+    "clan_name": "各位都是＊＊控",
+    "leader_name": "悠然",
+    "damage": 911200000,
+    "member_num": 30,
+    "grade_rank": 865
+  },
+  "272": {
+    "rank": 272,
+    "clan_name": "邪王真眼",
+    "leader_name": "種田的彼氏",
+    "damage": 911200000,
+    "member_num": 30,
+    "grade_rank": 1381
+  },
+  "273": {
+    "rank": 273,
+    "clan_name": "契阔",
+    "leader_name": "幻之鸣夏",
+    "damage": 911200000,
+    "member_num": 28,
+    "grade_rank": 1398
+  },
+  "274": {
+    "rank": 274,
     "clan_name": "咔叽大叔的咖啡屋",
     "leader_name": "Amekaji",
     "damage": 910800000,
     "member_num": 30,
     "grade_rank": 703
   },
-  "190": {
-    "rank": 190,
+  "275": {
+    "rank": 275,
+    "clan_name": "利己主义的海豹猎杀团",
+    "leader_name": "ukyo",
+    "damage": 900400000,
+    "member_num": 12,
+    "grade_rank": 4093
+  },
+  "276": {
+    "rank": 276,
     "clan_name": "昏星远月",
     "leader_name": "丛雨丛雨丛",
     "damage": 889600000,
     "member_num": 22,
     "grade_rank": 1044
   },
-  "191": {
-    "rank": 191,
+  "277": {
+    "rank": 277,
     "clan_name": "在兰德索尔说晚安",
     "leader_name": "梦梦奈",
     "damage": 886400000,
     "member_num": 30,
     "grade_rank": 67
   },
-  "192": {
-    "rank": 192,
+  "278": {
+    "rank": 278,
     "clan_name": "迦勒底小组",
     "leader_name": "houmy",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 633
   },
-  "193": {
-    "rank": 193,
+  "279": {
+    "rank": 279,
     "clan_name": "幻想乡玩家",
     "leader_name": "迪朗达尔",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 497
   },
-  "194": {
-    "rank": 194,
+  "280": {
+    "rank": 280,
     "clan_name": "毛玉单推协会",
     "leader_name": "萌毛玉",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 412
   },
-  "195": {
-    "rank": 195,
+  "281": {
+    "rank": 281,
     "clan_name": "失落的天堂",
     "leader_name": "怕死的鬼",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 591
   },
-  "196": {
-    "rank": 196,
+  "282": {
+    "rank": 282,
     "clan_name": "环奈连结",
     "leader_name": "夕宫银兵卫",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 890
   },
-  "197": {
-    "rank": 197,
+  "283": {
+    "rank": 283,
     "clan_name": "SOX团丶迦勒底茶会",
     "leader_name": "S小芥子",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 375
   },
-  "198": {
-    "rank": 198,
+  "284": {
+    "rank": 284,
     "clan_name": "圣殿骑士团",
     "leader_name": "Ryan_Ever",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 811
   },
-  "199": {
-    "rank": 199,
+  "285": {
+    "rank": 285,
     "clan_name": "二次元同好会",
     "leader_name": "4拖",
     "damage": 884800000,
     "member_num": 25,
     "grade_rank": 653
   },
-  "200": {
-    "rank": 200,
+  "286": {
+    "rank": 286,
     "clan_name": "妖猫之宿",
     "leader_name": "小白",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 588
   },
-  "201": {
-    "rank": 201,
+  "287": {
+    "rank": 287,
     "clan_name": "奥林匹斯众神",
     "leader_name": "NIni 3",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 366
   },
-  "202": {
-    "rank": 202,
+  "288": {
+    "rank": 288,
     "clan_name": "咕噜灵波的黄金剧场",
     "leader_name": "羽月",
     "damage": 884800000,
     "member_num": 17,
     "grade_rank": 1151
   },
-  "203": {
-    "rank": 203,
-    "clan_name": "水银灯",
-    "leader_name": "Rikka（）",
-    "damage": 884800000,
-    "member_num": 30,
-    "grade_rank": 519
-  },
-  "204": {
-    "rank": 204,
+  "289": {
+    "rank": 289,
     "clan_name": "＊＊一条街",
     "leader_name": "叶空",
     "damage": 884800000,
     "member_num": 26,
     "grade_rank": 4768
   },
-  "205": {
-    "rank": 205,
+  "290": {
+    "rank": 290,
     "clan_name": "艾特瓦尔",
     "leader_name": "Candyboy",
     "damage": 884800000,
     "member_num": 1,
     "grade_rank": 4412
   },
-  "206": {
-    "rank": 206,
+  "291": {
+    "rank": 291,
     "clan_name": "彩虹小屋",
     "leader_name": "迷路麋鹿",
     "damage": 884800000,
     "member_num": 15,
     "grade_rank": 2528
   },
-  "207": {
-    "rank": 207,
+  "292": {
+    "rank": 292,
     "clan_name": "云流九方",
     "leader_name": "三笙",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 994
   },
-  "208": {
-    "rank": 208,
+  "293": {
+    "rank": 293,
     "clan_name": "早季文学社",
     "leader_name": "布偶酱",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 304
   },
-  "209": {
-    "rank": 209,
+  "294": {
+    "rank": 294,
     "clan_name": "幽儿希卡",
     "leader_name": "空灵子",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 581
   },
-  "210": {
-    "rank": 210,
+  "295": {
+    "rank": 295,
     "clan_name": "红萌馆",
     "leader_name": "花月 希",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 1728
   },
-  "211": {
-    "rank": 211,
+  "296": {
+    "rank": 296,
     "clan_name": "时之虫拌面酱",
     "leader_name": "变成猫的鲸鱼",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 325
   },
-  "212": {
-    "rank": 212,
-    "clan_name": "梦栖之地",
-    "leader_name": "佩可莉姆",
-    "damage": 884800000,
-    "member_num": 29,
-    "grade_rank": 416
-  },
-  "213": {
-    "rank": 213,
+  "297": {
+    "rank": 297,
     "clan_name": "小仓唯臀部研究中心",
     "leader_name": "Dark丶羊 11",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 77
   },
-  "214": {
-    "rank": 214,
+  "298": {
+    "rank": 298,
     "clan_name": "天晴雪",
     "leader_name": "艾雅法拉",
     "damage": 884800000,
     "member_num": 27,
     "grade_rank": 1259
   },
-  "215": {
-    "rank": 215,
+  "299": {
+    "rank": 299,
     "clan_name": "FC焊接俱乐部",
     "leader_name": "摩恩克劳德",
     "damage": 884800000,
     "member_num": 23,
     "grade_rank": 940
   },
-  "216": {
-    "rank": 216,
+  "300": {
+    "rank": 300,
     "clan_name": "FX战士魔法伊蕾娜",
     "leader_name": "米猪吖",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 49
   },
-  "217": {
-    "rank": 217,
+  "301": {
+    "rank": 301,
     "clan_name": "Yuzusoft",
     "leader_name": "浪鸢",
     "damage": 884800000,
     "member_num": 29,
     "grade_rank": 3412
   },
-  "218": {
-    "rank": 218,
+  "302": {
+    "rank": 302,
     "clan_name": "油炸咸鱼",
     "leader_name": "Maybe",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 371
   },
-  "219": {
-    "rank": 219,
+  "303": {
+    "rank": 303,
     "clan_name": "蔚蓝星海",
     "leader_name": "9029",
     "damage": 884800000,
     "member_num": 26,
     "grade_rank": 3406
   },
-  "220": {
-    "rank": 220,
+  "304": {
+    "rank": 304,
     "clan_name": "妄想的世界",
     "leader_name": "佑树",
     "damage": 884800000,
     "member_num": 25,
     "grade_rank": 1602
   },
-  "221": {
-    "rank": 221,
+  "305": {
+    "rank": 305,
     "clan_name": "饮冰室·夏",
     "leader_name": "各务原抚子",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 223
   },
-  "222": {
-    "rank": 222,
+  "306": {
+    "rank": 306,
     "clan_name": "钉宫同好会",
     "leader_name": "叽",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 287
   },
-  "223": {
-    "rank": 223,
+  "307": {
+    "rank": 307,
     "clan_name": "闪耀十字军",
     "leader_name": "酋长",
     "damage": 884800000,
     "member_num": 29,
     "grade_rank": 260
   },
-  "224": {
-    "rank": 224,
-    "clan_name": "我一定也能出的",
-    "leader_name": "雪飞",
-    "damage": 884800000,
-    "member_num": 30,
-    "grade_rank": 131
-  },
-  "225": {
-    "rank": 225,
+  "308": {
+    "rank": 308,
     "clan_name": "星之阁",
     "leader_name": "灰色与青",
     "damage": 884800000,
     "member_num": 28,
     "grade_rank": 936
   },
-  "226": {
-    "rank": 226,
+  "309": {
+    "rank": 309,
     "clan_name": "菓子屋",
     "leader_name": "无名止水",
     "damage": 884800000,
     "member_num": 25,
     "grade_rank": 5470
   },
-  "227": {
-    "rank": 227,
+  "310": {
+    "rank": 310,
     "clan_name": "百万克拉玛咕咕王国",
     "leader_name": "shana",
     "damage": 884800000,
     "member_num": 29,
     "grade_rank": 443
   },
-  "228": {
-    "rank": 228,
+  "311": {
+    "rank": 311,
     "clan_name": "三刀休闲小行会",
     "leader_name": "魔物",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 417
   },
-  "229": {
-    "rank": 229,
+  "312": {
+    "rank": 312,
     "clan_name": "花誓",
     "leader_name": "晴海光华",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 768
   },
-  "230": {
-    "rank": 230,
+  "313": {
+    "rank": 313,
     "clan_name": "椰奶喵",
     "leader_name": "疯战翔",
     "damage": 884800000,
     "member_num": 27,
     "grade_rank": 1445
   },
-  "231": {
-    "rank": 231,
+  "314": {
+    "rank": 314,
     "clan_name": "月夜黑猫团",
     "leader_name": "DC大魔王",
     "damage": 884800000,
     "member_num": 22,
     "grade_rank": 2695
   },
-  "232": {
-    "rank": 232,
-    "clan_name": "樱高轻音部",
-    "leader_name": "秦卡依",
-    "damage": 884800000,
-    "member_num": 22,
-    "grade_rank": 2008
-  },
-  "233": {
-    "rank": 233,
+  "315": {
+    "rank": 315,
     "clan_name": "幽灵舞会",
     "leader_name": "幽夜",
     "damage": 884800000,
     "member_num": 30,
     "grade_rank": 483
   },
-  "234": {
-    "rank": 234,
+  "316": {
+    "rank": 316,
     "clan_name": "小小牢饭",
     "leader_name": "Rx",
     "damage": 884800000,
     "member_num": 29,
     "grade_rank": 289
   },
-  "235": {
-    "rank": 235,
+  "317": {
+    "rank": 317,
     "clan_name": "樱小路公馆",
     "leader_name": "真步",
     "damage": 884800000,
     "member_num": 19,
     "grade_rank": 1011
   },
-  "236": {
-    "rank": 236,
+  "318": {
+    "rank": 318,
+    "clan_name": "夜夜笙歌",
+    "leader_name": "咲夜",
+    "damage": 884800000,
+    "member_num": 22,
+    "grade_rank": 1017
+  },
+  "319": {
+    "rank": 319,
+    "clan_name": "科学护肝协会",
+    "leader_name": "佑树君(挖p场）",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 1386
+  },
+  "320": {
+    "rank": 320,
+    "clan_name": "FRANXX",
+    "leader_name": "02",
+    "damage": 884800000,
+    "member_num": 27,
+    "grade_rank": 461
+  },
+  "321": {
+    "rank": 321,
+    "clan_name": "21400岛风",
+    "leader_name": "初雪樱花",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 725
+  },
+  "322": {
+    "rank": 322,
+    "clan_name": "月光学院",
+    "leader_name": "明非泽",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 3230
+  },
+  "323": {
+    "rank": 323,
+    "clan_name": "姬佬集聚地",
+    "leader_name": "佑树",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 4389
+  },
+  "324": {
+    "rank": 324,
+    "clan_name": "碎月柠檬妙妙屋",
+    "leader_name": "夏",
+    "damage": 884800000,
+    "member_num": 28,
+    "grade_rank": 704
+  },
+  "325": {
+    "rank": 325,
+    "clan_name": "拉文克劳学院",
+    "leader_name": "椿词爵士",
+    "damage": 884800000,
+    "member_num": 28,
+    "grade_rank": 674
+  },
+  "326": {
+    "rank": 326,
+    "clan_name": "龙与虎",
+    "leader_name": "扎克斯曾",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 544
+  },
+  "327": {
+    "rank": 327,
+    "clan_name": "北方栖姬",
+    "leader_name": "谋勇兼备",
+    "damage": 884800000,
+    "member_num": 18,
+    "grade_rank": 1052
+  },
+  "328": {
+    "rank": 328,
+    "clan_name": "除不尽",
+    "leader_name": "十三",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 509
+  },
+  "329": {
+    "rank": 329,
+    "clan_name": "布丁爱布丁",
+    "leader_name": "彩虹",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 712
+  },
+  "330": {
+    "rank": 330,
+    "clan_name": "暗影岛",
+    "leader_name": "东京",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 410
+  },
+  "331": {
+    "rank": 331,
+    "clan_name": "我那么大一个耀光呢",
+    "leader_name": "晓黑黑",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 643
+  },
+  "332": {
+    "rank": 332,
+    "clan_name": "古灵精怪",
+    "leader_name": "刘玄皓（白昊）",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 150
+  },
+  "333": {
+    "rank": 333,
+    "clan_name": "我熬走了五个会长",
+    "leader_name": "小智乃敲可爱",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 315
+  },
+  "334": {
+    "rank": 334,
+    "clan_name": "天圣",
+    "leader_name": "天佑中华",
+    "damage": 884800000,
+    "member_num": 21,
+    "grade_rank": 4386
+  },
+  "335": {
+    "rank": 335,
+    "clan_name": "Akity Park",
+    "leader_name": "Yukari196",
+    "damage": 884800000,
+    "member_num": 21,
+    "grade_rank": 1473
+  },
+  "336": {
+    "rank": 336,
+    "clan_name": "枫叶",
+    "leader_name": "枫",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 336
+  },
+  "337": {
+    "rank": 337,
+    "clan_name": "战舰少女R第一镇守府",
+    "leader_name": "列克星敦是懒狼",
+    "damage": 884800000,
+    "member_num": 22,
+    "grade_rank": 1116
+  },
+  "338": {
+    "rank": 338,
+    "clan_name": "萨提洛斯的小羊",
+    "leader_name": "食雪汉",
+    "damage": 884800000,
+    "member_num": 28,
+    "grade_rank": 587
+  },
+  "339": {
+    "rank": 339,
+    "clan_name": "村咲佑树会",
+    "leader_name": "村咲佑树",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 1580
+  },
+  "340": {
+    "rank": 340,
+    "clan_name": "八筒SAMA的夢想",
+    "leader_name": "Masato",
+    "damage": 884800000,
+    "member_num": 20,
+    "grade_rank": 1168
+  },
+  "341": {
+    "rank": 341,
+    "clan_name": "天下太白",
+    "leader_name": "火舞旋风劈",
+    "damage": 884800000,
+    "member_num": 11,
+    "grade_rank": 3964
+  },
+  "342": {
+    "rank": 342,
+    "clan_name": "木风恋影",
+    "leader_name": "奈瑟尼奥.亚甘德",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 471
+  },
+  "343": {
+    "rank": 343,
+    "clan_name": "十字蔷薇会",
+    "leader_name": "JO级咸鱼",
+    "damage": 884800000,
+    "member_num": 27,
+    "grade_rank": 664
+  },
+  "344": {
+    "rank": 344,
+    "clan_name": "夜梅星灯",
+    "leader_name": "JOJO",
+    "damage": 884800000,
+    "member_num": 30,
+    "grade_rank": 87
+  },
+  "345": {
+    "rank": 345,
+    "clan_name": "ue对不起",
+    "leader_name": "立花奏",
+    "damage": 884800000,
+    "member_num": 21,
+    "grade_rank": 1516
+  },
+  "346": {
+    "rank": 346,
+    "clan_name": "Life talk ",
+    "leader_name": "三三得玖",
+    "damage": 884800000,
+    "member_num": 24,
+    "grade_rank": 1776
+  },
+  "347": {
+    "rank": 347,
+    "clan_name": "浜咲学园",
+    "leader_name": "嘉神川诺艾尔",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 1541
+  },
+  "348": {
+    "rank": 348,
+    "clan_name": "京阿尼revive",
+    "leader_name": "瓜子",
+    "damage": 884800000,
+    "member_num": 29,
+    "grade_rank": 347
+  },
+  "349": {
+    "rank": 349,
+    "clan_name": "酒肆",
+    "leader_name": "九思",
+    "damage": 884800000,
+    "member_num": 13,
+    "grade_rank": 6037
+  },
+  "350": {
+    "rank": 350,
     "clan_name": "我们总是非常甜！",
     "leader_name": "单继雪",
     "damage": 880000000,
     "member_num": 28,
     "grade_rank": 858
   },
-  "237": {
-    "rank": 237,
+  "351": {
+    "rank": 351,
     "clan_name": "夜月",
     "leader_name": "夜月 公会长招",
     "damage": 880000000,
     "member_num": 19,
     "grade_rank": 1532
   },
-  "238": {
-    "rank": 238,
+  "352": {
+    "rank": 352,
     "clan_name": "阿酷奶姿",
     "leader_name": "実名",
     "damage": 880000000,
     "member_num": 24,
     "grade_rank": 1045
   },
-  "239": {
-    "rank": 239,
-    "clan_name": "金辉恋曲四重奏",
-    "leader_name": "[b]梦梦贝利雅",
-    "damage": 870800000,
-    "member_num": 30,
-    "grade_rank": 104
+  "353": {
+    "rank": 353,
+    "clan_name": "月光与飞鸟",
+    "leader_name": "佑树",
+    "damage": 880000000,
+    "member_num": 24,
+    "grade_rank": 1435
   },
-  "240": {
-    "rank": 240,
+  "354": {
+    "rank": 354,
     "clan_name": "马猴烧酒总基地",
     "leader_name": "佑树",
     "damage": 858400000,
     "member_num": 28,
     "grade_rank": 2193
   },
-  "241": {
-    "rank": 241,
-    "clan_name": "迦南之心",
-    "leader_name": "十月",
-    "damage": 855600000,
-    "member_num": 29,
-    "grade_rank": 276
-  },
-  "242": {
-    "rank": 242,
-    "clan_name": "异次元小卖部",
-    "leader_name": "ziheng0。0",
-    "damage": 855600000,
-    "member_num": 30,
-    "grade_rank": 211
-  },
-  "243": {
-    "rank": 243,
+  "355": {
+    "rank": 355,
     "clan_name": "一个人的连结",
     "leader_name": "Ayano",
     "damage": 855600000,
     "member_num": 30,
     "grade_rank": 2898
   },
-  "244": {
-    "rank": 244,
+  "356": {
+    "rank": 356,
     "clan_name": "森林乐观小屋",
     "leader_name": "屠龙者阿酋（弃坑）",
     "damage": 855600000,
     "member_num": 23,
     "grade_rank": 4391
   },
-  "245": {
-    "rank": 245,
-    "clan_name": "小小甜心～猫咪很可怕",
-    "leader_name": "孑孓",
+  "357": {
+    "rank": 357,
+    "clan_name": "风之国度",
+    "leader_name": "风舞影者",
+    "damage": 855600000,
+    "member_num": 27,
+    "grade_rank": 1002
+  },
+  "358": {
+    "rank": 358,
+    "clan_name": "姬塔official",
+    "leader_name": "古桐",
     "damage": 855600000,
     "member_num": 30,
-    "grade_rank": 40
+    "grade_rank": 313
   },
-  "246": {
-    "rank": 246,
+  "359": {
+    "rank": 359,
     "clan_name": "罗德岛的换头茶会",
     "leader_name": "一只萌新喵～",
     "damage": 854000000,
     "member_num": 30,
     "grade_rank": 2325
   },
-  "247": {
-    "rank": 247,
+  "360": {
+    "rank": 360,
     "clan_name": "火星救援部",
     "leader_name": "落雁",
     "damage": 844800000,
     "member_num": 26,
     "grade_rank": 444
   },
-  "248": {
-    "rank": 248,
+  "361": {
+    "rank": 361,
     "clan_name": "纯净小岛协会",
     "leader_name": "merv",
     "damage": 844800000,
     "member_num": 25,
     "grade_rank": 1646
   },
-  "249": {
-    "rank": 249,
+  "362": {
+    "rank": 362,
     "clan_name": "花月连结",
     "leader_name": "咲守未来",
     "damage": 844800000,
     "member_num": 21,
     "grade_rank": 1152
   },
-  "250": {
-    "rank": 250,
-    "clan_name": "慢生活慢游戏",
-    "leader_name": "九方小涵子",
-    "damage": 844800000,
-    "member_num": 8,
-    "grade_rank": 3340
-  },
-  "251": {
-    "rank": 251,
+  "363": {
+    "rank": 363,
     "clan_name": "冰川极光.Cyan",
     "leader_name": "星幻极光",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 249
   },
-  "252": {
-    "rank": 252,
+  "364": {
+    "rank": 364,
     "clan_name": "煌东统御院",
     "leader_name": "团子",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 338
   },
-  "253": {
-    "rank": 253,
+  "365": {
+    "rank": 365,
     "clan_name": "喵语花茶",
     "leader_name": "梅娅night",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 515
   },
-  "254": {
-    "rank": 254,
+  "366": {
+    "rank": 366,
     "clan_name": "JustMonika",
     "leader_name": "无月",
     "damage": 844800000,
     "member_num": 21,
     "grade_rank": 1969
   },
-  "255": {
-    "rank": 255,
+  "367": {
+    "rank": 367,
     "clan_name": "神圣罗马帝国",
     "leader_name": "城北徐公",
     "damage": 844800000,
     "member_num": 29,
     "grade_rank": 740
   },
-  "256": {
-    "rank": 256,
+  "368": {
+    "rank": 368,
     "clan_name": "异世界链接",
     "leader_name": "团长，你在赣什么啊",
     "damage": 844800000,
     "member_num": 29,
     "grade_rank": 1255
   },
-  "257": {
-    "rank": 257,
+  "369": {
+    "rank": 369,
     "clan_name": "绯红之月",
     "leader_name": "東",
     "damage": 844800000,
     "member_num": 29,
     "grade_rank": 705
   },
-  "258": {
-    "rank": 258,
+  "370": {
+    "rank": 370,
     "clan_name": "喵拉 调味酱大冒险",
     "leader_name": "键",
     "damage": 844800000,
     "member_num": 23,
     "grade_rank": 1771
   },
-  "259": {
-    "rank": 259,
+  "371": {
+    "rank": 371,
     "clan_name": "千月结",
     "leader_name": "倾世之雨",
     "damage": 844800000,
     "member_num": 23,
     "grade_rank": 976
   },
-  "260": {
-    "rank": 260,
+  "372": {
+    "rank": 372,
     "clan_name": "约会大作战",
     "leader_name": "和风穗积",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 381
   },
-  "261": {
-    "rank": 261,
+  "373": {
+    "rank": 373,
     "clan_name": "Re.Dx大枫树",
     "leader_name": "北",
     "damage": 844800000,
     "member_num": 27,
     "grade_rank": 913
   },
-  "262": {
-    "rank": 262,
+  "374": {
+    "rank": 374,
     "clan_name": "SteinsGate",
     "leader_name": "talos",
     "damage": 844800000,
     "member_num": 20,
     "grade_rank": 1441
   },
-  "263": {
-    "rank": 263,
+  "375": {
+    "rank": 375,
     "clan_name": "心连情结ReDive",
     "leader_name": "千恋",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 285
   },
-  "264": {
-    "rank": 264,
+  "376": {
+    "rank": 376,
     "clan_name": "TheMeOFsSs",
     "leader_name": "落合 枫 2",
     "damage": 844800000,
     "member_num": 29,
     "grade_rank": 441
   },
-  "265": {
-    "rank": 265,
-    "clan_name": "条纹面包会喵叫",
-    "leader_name": "特大份宇宙炒饭",
-    "damage": 844800000,
-    "member_num": 25,
-    "grade_rank": 966
-  },
-  "266": {
-    "rank": 266,
+  "377": {
+    "rank": 377,
     "clan_name": "我不想打公会战",
     "leader_name": "琉璃焰",
     "damage": 844800000,
     "member_num": 22,
     "grade_rank": 1448
   },
-  "267": {
-    "rank": 267,
+  "378": {
+    "rank": 378,
     "clan_name": "猪猪领域",
     "leader_name": "北欢qwq",
     "damage": 844800000,
     "member_num": 26,
     "grade_rank": 440
   },
-  "268": {
-    "rank": 268,
+  "379": {
+    "rank": 379,
     "clan_name": "月溪镇",
     "leader_name": "沧海龙克里斯丁",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 383
   },
-  "269": {
-    "rank": 269,
-    "clan_name": "烧麦保护协会",
-    "leader_name": "Kano晓麦",
-    "damage": 844800000,
-    "member_num": 30,
-    "grade_rank": 217
-  },
-  "270": {
-    "rank": 270,
+  "380": {
+    "rank": 380,
     "clan_name": "椿之丘第一实验小学",
     "leader_name": "皓皓",
     "damage": 844800000,
     "member_num": 26,
     "grade_rank": 1336
   },
-  "271": {
-    "rank": 271,
+  "381": {
+    "rank": 381,
     "clan_name": "新曰暮里",
     "leader_name": "秋雅-求求了给我13",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 266
   },
-  "272": {
-    "rank": 272,
+  "382": {
+    "rank": 382,
     "clan_name": "樱吹雪的贝壳茶壶",
     "leader_name": "SPACE大空",
     "damage": 844800000,
     "member_num": 29,
     "grade_rank": 299
   },
-  "273": {
-    "rank": 273,
+  "383": {
+    "rank": 383,
     "clan_name": "世界第一可爱",
     "leader_name": "墨枫",
     "damage": 844800000,
     "member_num": 27,
     "grade_rank": 1111
   },
-  "274": {
-    "rank": 274,
+  "384": {
+    "rank": 384,
     "clan_name": "枫花雪月寒冰花",
     "leader_name": "鱼鱼",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 691
   },
-  "275": {
-    "rank": 275,
+  "385": {
+    "rank": 385,
     "clan_name": "爆炒黄油匆",
     "leader_name": "No.39 保20",
     "damage": 844800000,
     "member_num": 29,
     "grade_rank": 333
   },
-  "276": {
-    "rank": 276,
+  "386": {
+    "rank": 386,
     "clan_name": "秋名山拉车队",
     "leader_name": "梦飞",
     "damage": 844800000,
     "member_num": 22,
     "grade_rank": 823
   },
-  "277": {
-    "rank": 277,
+  "387": {
+    "rank": 387,
     "clan_name": "在幻想乡开冲",
     "leader_name": "七海小天使",
     "damage": 844800000,
     "member_num": 30,
     "grade_rank": 636
   },
-  "278": {
-    "rank": 278,
+  "388": {
+    "rank": 388,
+    "clan_name": "幼儿园校车",
+    "leader_name": "派大星",
+    "damage": 844800000,
+    "member_num": 29,
+    "grade_rank": 741
+  },
+  "389": {
+    "rank": 389,
+    "clan_name": "无垢识空之境界",
+    "leader_name": "世楚",
+    "damage": 844800000,
+    "member_num": 29,
+    "grade_rank": 990
+  },
+  "390": {
+    "rank": 390,
+    "clan_name": "相亲相爱一家人",
+    "leader_name": "只有29墓可以吗",
+    "damage": 844800000,
+    "member_num": 29,
+    "grade_rank": 1003
+  },
+  "391": {
+    "rank": 391,
+    "clan_name": "Violet",
+    "leader_name": "彼得他大帝.",
+    "damage": 844800000,
+    "member_num": 23,
+    "grade_rank": 1793
+  },
+  "392": {
+    "rank": 392,
+    "clan_name": "星落美食殿",
+    "leader_name": "小兑",
+    "damage": 844800000,
+    "member_num": 29,
+    "grade_rank": 323
+  },
+  "393": {
+    "rank": 393,
+    "clan_name": "永夜之辉",
+    "leader_name": "永夜骑士（会战✘",
+    "damage": 844800000,
+    "member_num": 19,
+    "grade_rank": 1050
+  },
+  "394": {
+    "rank": 394,
+    "clan_name": "兰德索尔汽修厂",
+    "leader_name": "西国",
+    "damage": 844800000,
+    "member_num": 30,
+    "grade_rank": 584
+  },
+  "395": {
+    "rank": 395,
+    "clan_name": "公主连接养老院",
+    "leader_name": "姬野永远",
+    "damage": 844800000,
+    "member_num": 30,
+    "grade_rank": 1169
+  },
+  "396": {
+    "rank": 396,
+    "clan_name": "七丘",
+    "leader_name": "本台记者喻文波",
+    "damage": 844800000,
+    "member_num": 30,
+    "grade_rank": 200
+  },
+  "397": {
+    "rank": 397,
+    "clan_name": "Girls邦多Cry",
+    "leader_name": "Transgress",
+    "damage": 844800000,
+    "member_num": 30,
+    "grade_rank": 433
+  },
+  "398": {
+    "rank": 398,
+    "clan_name": "大枫树",
+    "leader_name": "亮亮945",
+    "damage": 844800000,
+    "member_num": 25,
+    "grade_rank": 1176
+  },
+  "399": {
+    "rank": 399,
+    "clan_name": "SOUL DEW",
+    "leader_name": "敗犬泰迪太多了",
+    "damage": 844800000,
+    "member_num": 29,
+    "grade_rank": 352
+  },
+  "400": {
+    "rank": 400,
+    "clan_name": "稚年",
+    "leader_name": "爱河君",
+    "damage": 844800000,
+    "member_num": 30,
+    "grade_rank": 330
+  },
+  "401": {
+    "rank": 401,
     "clan_name": "舰R咸鱼三刀会",
     "leader_name": "艾陆可",
     "damage": 840000000,
     "member_num": 24,
     "grade_rank": 1674
   },
-  "279": {
-    "rank": 279,
+  "402": {
+    "rank": 402,
     "clan_name": "纳萨力克地下大坟墓",
     "leader_name": "看破",
     "damage": 831200000,
     "member_num": 11,
     "grade_rank": 6280
   },
-  "280": {
-    "rank": 280,
+  "403": {
+    "rank": 403,
     "clan_name": "杜王町电台",
     "leader_name": "好多年货",
     "damage": 831200000,
     "member_num": 28,
     "grade_rank": 927
   },
-  "281": {
-    "rank": 281,
+  "404": {
+    "rank": 404,
     "clan_name": "罗薇娜商会焊接办事处",
     "leader_name": "绪山真寻",
     "damage": 829600000,
     "member_num": 30,
     "grade_rank": 580
   },
-  "282": {
-    "rank": 282,
-    "clan_name": "兔子窝",
-    "leader_name": "幽灵",
+  "405": {
+    "rank": 405,
+    "clan_name": "大云山动物园",
+    "leader_name": "马克兔",
     "damage": 829600000,
     "member_num": 30,
-    "grade_rank": 96
+    "grade_rank": 116
   },
-  "283": {
-    "rank": 283,
-    "clan_name": "苍穹的回忆",
-    "leader_name": "Takigawa",
+  "406": {
+    "rank": 406,
+    "clan_name": "可可萝的小暖窝",
+    "leader_name": "翙灵",
     "damage": 829600000,
     "member_num": 30,
-    "grade_rank": 94
+    "grade_rank": 101
   },
-  "284": {
-    "rank": 284,
+  "407": {
+    "rank": 407,
     "clan_name": "铁血战士",
     "leader_name": "Fung",
     "damage": 828000000,
     "member_num": 30,
     "grade_rank": 1112
   },
-  "285": {
-    "rank": 285,
+  "408": {
+    "rank": 408,
     "clan_name": "饮冰室·春",
     "leader_name": "Xhxh",
     "damage": 828000000,
     "member_num": 30,
     "grade_rank": 119
   },
-  "286": {
-    "rank": 286,
+  "409": {
+    "rank": 409,
     "clan_name": "在兰德索尔说午安",
     "leader_name": "沐影",
     "damage": 828000000,
     "member_num": 30,
     "grade_rank": 1093
   },
-  "287": {
-    "rank": 287,
+  "410": {
+    "rank": 410,
+    "clan_name": "越富狠大天团",
+    "leader_name": "天启之幻",
+    "damage": 828000000,
+    "member_num": 29,
+    "grade_rank": 747
+  },
+  "411": {
+    "rank": 411,
     "clan_name": "小树瑞士卷",
     "leader_name": "leeder",
     "damage": 818800000,
     "member_num": 30,
     "grade_rank": 409
   },
-  "288": {
-    "rank": 288,
+  "412": {
+    "rank": 412,
     "clan_name": "钉宫四萌",
     "leader_name": "永远喜欢朝武芳乃14",
     "damage": 814000000,
     "member_num": 30,
     "grade_rank": 341
   },
-  "289": {
-    "rank": 289,
-    "clan_name": "葉桜之歌",
-    "leader_name": "Violet",
-    "damage": 814000000,
-    "member_num": 30,
-    "grade_rank": 66
-  },
-  "290": {
-    "rank": 290,
+  "413": {
+    "rank": 413,
     "clan_name": "镜中雪景",
     "leader_name": "樱小路啵啵",
     "damage": 814000000,
     "member_num": 29,
     "grade_rank": 914
   },
-  "291": {
-    "rank": 291,
+  "414": {
+    "rank": 414,
     "clan_name": "俱乐部",
     "leader_name": "棋",
     "damage": 814000000,
     "member_num": 30,
     "grade_rank": 5985
   },
-  "292": {
-    "rank": 292,
+  "415": {
+    "rank": 415,
     "clan_name": "原 七海",
     "leader_name": "在原七海",
     "damage": 814000000,
     "member_num": 30,
     "grade_rank": 1673
   },
-  "293": {
-    "rank": 293,
-    "clan_name": "红魔馆",
-    "leader_name": "trainer",
+  "416": {
+    "rank": 416,
+    "clan_name": "为了更好的明天",
+    "leader_name": "阿虚",
     "damage": 801600000,
-    "member_num": 26,
-    "grade_rank": 3853
+    "member_num": 25,
+    "grade_rank": 1247
   },
-  "294": {
-    "rank": 294,
-    "clan_name": "双星物语",
-    "leader_name": "L丶mit",
-    "damage": 801600000,
-    "member_num": 21,
-    "grade_rank": 946
-  },
-  "295": {
-    "rank": 295,
+  "417": {
+    "rank": 417,
     "clan_name": "魔王与勇者们",
     "leader_name": "硫氢碘氚",
     "damage": 800000000,
     "member_num": 29,
     "grade_rank": 398
   },
-  "296": {
-    "rank": 296,
+  "418": {
+    "rank": 418,
     "clan_name": "辣个甜心公会",
     "leader_name": "PeCOPeCO",
     "damage": 800000000,
     "member_num": 30,
     "grade_rank": 1038
   },
-  "297": {
-    "rank": 297,
+  "419": {
+    "rank": 419,
     "clan_name": "咸鱼的养老院",
     "leader_name": "oqzrrskzb",
     "damage": 799464661,
     "member_num": 30,
     "grade_rank": 3026
   },
-  "298": {
-    "rank": 298,
+  "420": {
+    "rank": 420,
+    "clan_name": "早安社",
+    "leader_name": "觉悟ZERO3",
+    "damage": 789600000,
+    "member_num": 30,
+    "grade_rank": 239
+  },
+  "421": {
+    "rank": 421,
     "clan_name": "养老协会",
     "leader_name": "佑树",
     "damage": 786330208,
     "member_num": 30,
     "grade_rank": 3618
   },
-  "299": {
-    "rank": 299,
-    "clan_name": "M盟帝国",
-    "leader_name": "辣鸡冰（2个都在挖求",
-    "damage": 775600000,
-    "member_num": 23,
-    "grade_rank": 1177
-  },
-  "300": {
-    "rank": 300,
+  "422": {
+    "rank": 422,
     "clan_name": "スワローテイル",
     "leader_name": "三笙",
     "damage": 769600000,
     "member_num": 1,
     "grade_rank": 4377
   },
-  "301": {
-    "rank": 301,
-    "clan_name": "摆烂公会",
-    "leader_name": "DOYO",
-    "damage": 748000000,
-    "member_num": 13,
-    "grade_rank": 1975
+  "423": {
+    "rank": 423,
+    "clan_name": "罗莉收容所",
+    "leader_name": "宣告",
+    "damage": 769600000,
+    "member_num": 30,
+    "grade_rank": 524
   },
-  "302": {
-    "rank": 302,
+  "424": {
+    "rank": 424,
+    "clan_name": "迷途者的茶会",
+    "leader_name": "南宫问天",
+    "damage": 769600000,
+    "member_num": 27,
+    "grade_rank": 662
+  },
+  "425": {
+    "rank": 425,
+    "clan_name": "怎样？打爆你！",
+    "leader_name": "明月 栞那20/17",
+    "damage": 761600000,
+    "member_num": 30,
+    "grade_rank": 185
+  },
+  "426": {
+    "rank": 426,
+    "clan_name": "S1秋季品酒吃鱼协会",
+    "leader_name": "在原七海",
+    "damage": 758800000,
+    "member_num": 30,
+    "grade_rank": 130
+  },
+  "427": {
+    "rank": 427,
+    "clan_name": "咸鱼大家庭没你真不行",
+    "leader_name": "劳伦缇娜",
+    "damage": 748000000,
+    "member_num": 25,
+    "grade_rank": 1648
+  },
+  "428": {
+    "rank": 428,
+    "clan_name": "佛系领低保",
+    "leader_name": "暮叶",
+    "damage": 748000000,
+    "member_num": 30,
+    "grade_rank": 3440
+  },
+  "429": {
+    "rank": 429,
+    "clan_name": "月上神明",
+    "leader_name": "騎士君",
+    "damage": 748000000,
+    "member_num": 30,
+    "grade_rank": 487
+  },
+  "430": {
+    "rank": 430,
+    "clan_name": "平安京里一条街（贰）",
+    "leader_name": "蘑菇汤",
+    "damage": 748000000,
+    "member_num": 11,
+    "grade_rank": 5532
+  },
+  "431": {
+    "rank": 431,
+    "clan_name": "雲夢澤",
+    "leader_name": "纯粹容器",
+    "damage": 715600000,
+    "member_num": 29,
+    "grade_rank": 1244
+  },
+  "432": {
+    "rank": 432,
     "clan_name": "樱花养老公会",
     "leader_name": "萝莉控",
     "damage": 704800000,
     "member_num": 29,
     "grade_rank": 243
   },
-  "303": {
-    "rank": 303,
-    "clan_name": "圣域星辰十字军",
-    "leader_name": "风痕",
-    "damage": 704800000,
-    "member_num": 30,
-    "grade_rank": 75
-  },
-  "304": {
-    "rank": 304,
+  "433": {
+    "rank": 433,
     "clan_name": "狸猫的乐园",
     "leader_name": "恋若泪止",
     "damage": 704800000,
     "member_num": 30,
     "grade_rank": 291
   },
-  "305": {
-    "rank": 305,
+  "434": {
+    "rank": 434,
     "clan_name": "HOHO行会",
     "leader_name": "DOTA2 HOHO",
     "damage": 704800000,
     "member_num": 28,
     "grade_rank": 316
   },
-  "306": {
-    "rank": 306,
+  "435": {
+    "rank": 435,
     "clan_name": "阿梦黑粉聚集地",
     "leader_name": "小花音就是天使！",
     "damage": 704800000,
     "member_num": 26,
     "grade_rank": 696
   },
-  "307": {
-    "rank": 307,
+  "436": {
+    "rank": 436,
     "clan_name": "东方project",
     "leader_name": "佑树",
     "damage": 704800000,
     "member_num": 22,
     "grade_rank": 3536
   },
-  "308": {
-    "rank": 308,
+  "437": {
+    "rank": 437,
     "clan_name": "欧气聚集地",
     "leader_name": "Ron",
     "damage": 704800000,
     "member_num": 24,
     "grade_rank": 1757
   },
-  "309": {
-    "rank": 309,
+  "438": {
+    "rank": 438,
     "clan_name": "月夜的黑猫",
     "leader_name": "哈基米曼波和欧耶",
     "damage": 704800000,
     "member_num": 27,
     "grade_rank": 868
   },
-  "310": {
-    "rank": 310,
+  "439": {
+    "rank": 439,
     "clan_name": "泛四楼焊接屋",
     "leader_name": "一颗树丶",
     "damage": 704800000,
     "member_num": 21,
     "grade_rank": 1414
   },
-  "311": {
-    "rank": 311,
-    "clan_name": "暴击春黑的露娜酱",
-    "leader_name": "半音",
-    "damage": 704800000,
-    "member_num": 30,
-    "grade_rank": 236
-  },
-  "312": {
-    "rank": 312,
-    "clan_name": "科学护肝协会",
-    "leader_name": "佑树君(挖p场）",
-    "damage": 704800000,
-    "member_num": 29,
-    "grade_rank": 1386
-  },
-  "313": {
-    "rank": 313,
+  "440": {
+    "rank": 440,
     "clan_name": "蔚蓝方舟",
     "leader_name": "凯露的猫猫头好温暖",
     "damage": 704800000,
     "member_num": 30,
     "grade_rank": 332
   },
-  "314": {
-    "rank": 314,
+  "441": {
+    "rank": 441,
     "clan_name": "纯白的花嫁",
     "leader_name": "黛冬优子",
     "damage": 704800000,
     "member_num": 30,
     "grade_rank": 556
   },
-  "315": {
-    "rank": 315,
+  "442": {
+    "rank": 442,
     "clan_name": "风犬少年的天空",
     "leader_name": "鹫巢",
     "damage": 704800000,
     "member_num": 30,
     "grade_rank": 361
   },
-  "316": {
-    "rank": 316,
-    "clan_name": "上流丶开始的早睡生活",
-    "leader_name": "錵",
-    "damage": 704800000,
-    "member_num": 30,
-    "grade_rank": 139
-  },
-  "317": {
-    "rank": 317,
+  "443": {
+    "rank": 443,
     "clan_name": "你喜欢可莉吗",
     "leader_name": "16号爱人",
     "damage": 704800000,
     "member_num": 30,
     "grade_rank": 202
   },
-  "318": {
-    "rank": 318,
-    "clan_name": "夜夜笙歌",
-    "leader_name": "咲夜",
+  "444": {
+    "rank": 444,
+    "clan_name": "Asuka",
+    "leader_name": "菠萝渣",
     "damage": 704800000,
-    "member_num": 22,
-    "grade_rank": 1017
+    "member_num": 29,
+    "grade_rank": 536
   },
-  "319": {
-    "rank": 319,
-    "clan_name": "FRANXX",
-    "leader_name": "02",
+  "445": {
+    "rank": 445,
+    "clan_name": "麻麻饭堂",
+    "leader_name": "米泛",
     "damage": 704800000,
-    "member_num": 27,
-    "grade_rank": 461
+    "member_num": 30,
+    "grade_rank": 257
   },
-  "320": {
-    "rank": 320,
-    "clan_name": "可能随缘但不休闲",
-    "leader_name": "Sefthy战斗督导",
-    "damage": 700000000,
-    "member_num": 25,
-    "grade_rank": 1171
+  "446": {
+    "rank": 446,
+    "clan_name": "水菓篮紫",
+    "leader_name": "苍蓝",
+    "damage": 704800000,
+    "member_num": 30,
+    "grade_rank": 198
   },
-  "321": {
-    "rank": 321,
+  "447": {
+    "rank": 447,
+    "clan_name": "教坊司",
+    "leader_name": "乱世宏图",
+    "damage": 704800000,
+    "member_num": 8,
+    "grade_rank": 3335
+  },
+  "448": {
+    "rank": 448,
+    "clan_name": "佐伯湾联合舰队",
+    "leader_name": "江枫",
+    "damage": 704800000,
+    "member_num": 30,
+    "grade_rank": 10
+  },
+  "449": {
+    "rank": 449,
+    "clan_name": "放学后的下午茶时间",
+    "leader_name": "峰丶",
+    "damage": 704800000,
+    "member_num": 30,
+    "grade_rank": 456
+  },
+  "450": {
+    "rank": 450,
+    "clan_name": "来杯奶茶微辣谢谢",
+    "leader_name": "西奥",
+    "damage": 704800000,
+    "member_num": 30,
+    "grade_rank": 427
+  },
+  "451": {
+    "rank": 451,
+    "clan_name": "咕噜灵波～",
+    "leader_name": "碎尘",
+    "damage": 704800000,
+    "member_num": 29,
+    "grade_rank": 516
+  },
+  "452": {
+    "rank": 452,
+    "clan_name": "听花若北",
+    "leader_name": "一字ID",
+    "damage": 704800000,
+    "member_num": 23,
+    "grade_rank": 1040
+  },
+  "453": {
+    "rank": 453,
+    "clan_name": "天外之花",
+    "leader_name": "cxins",
+    "damage": 704800000,
+    "member_num": 30,
+    "grade_rank": 110
+  },
+  "454": {
+    "rank": 454,
+    "clan_name": "新曰暮里",
+    "leader_name": "水爆弓",
+    "damage": 704800000,
+    "member_num": 30,
+    "grade_rank": 129
+  },
+  "455": {
+    "rank": 455,
+    "clan_name": "邦邦人聚集地",
+    "leader_name": "异眼丁真",
+    "damage": 704800000,
+    "member_num": 29,
+    "grade_rank": 4340
+  },
+  "456": {
+    "rank": 456,
+    "clan_name": "战略研究院784",
+    "leader_name": "東郭憐尘",
+    "damage": 704800000,
+    "member_num": 19,
+    "grade_rank": 1000
+  },
+  "457": {
+    "rank": 457,
     "clan_name": "云玩组",
     "leader_name": "公主骑士",
     "damage": 697324408,
     "member_num": 23,
     "grade_rank": 1080
   },
-  "322": {
-    "rank": 322,
+  "458": {
+    "rank": 458,
     "clan_name": "神州重工研发基地",
     "leader_name": "四神",
     "damage": 694000000,
     "member_num": 29,
     "grade_rank": 256
   },
-  "323": {
-    "rank": 323,
+  "459": {
+    "rank": 459,
+    "clan_name": "雪之回忆",
+    "leader_name": "和泉妃爱",
+    "damage": 675600000,
+    "member_num": 30,
+    "grade_rank": 5
+  },
+  "460": {
+    "rank": 460,
+    "clan_name": "529",
+    "leader_name": "子吟子归语",
+    "damage": 674000000,
+    "member_num": 30,
+    "grade_rank": 163
+  },
+  "461": {
+    "rank": 461,
     "clan_name": "[b]黑猫保护协会",
     "leader_name": "紫梦灵",
     "damage": 661600000,
     "member_num": 30,
     "grade_rank": 1752
   },
-  "324": {
-    "rank": 324,
+  "462": {
+    "rank": 462,
     "clan_name": "月下芳华",
     "leader_name": "彼方",
     "damage": 661600000,
     "member_num": 27,
     "grade_rank": 1068
   },
-  "325": {
-    "rank": 325,
+  "463": {
+    "rank": 463,
     "clan_name": "放课后茶会",
     "leader_name": "鸽鸽乄",
     "damage": 661600000,
     "member_num": 30,
     "grade_rank": 1562
   },
-  "326": {
-    "rank": 326,
+  "464": {
+    "rank": 464,
     "clan_name": "全体起立！",
     "leader_name": "我带你们打",
     "damage": 661600000,
     "member_num": 2,
     "grade_rank": 0
   },
-  "327": {
-    "rank": 327,
+  "465": {
+    "rank": 465,
     "clan_name": "幻梦往昔",
     "leader_name": "云流深",
     "damage": 661600000,
     "member_num": 30,
     "grade_rank": 2899
   },
-  "328": {
-    "rank": 328,
+  "466": {
+    "rank": 466,
     "clan_name": "口秋口秋部",
     "leader_name": "吾王",
     "damage": 661600000,
     "member_num": 30,
     "grade_rank": 2083
   },
-  "329": {
-    "rank": 329,
+  "467": {
+    "rank": 467,
     "clan_name": "摸鱼幻想乡",
     "leader_name": "天之宅",
     "damage": 661600000,
     "member_num": 25,
     "grade_rank": 3011
   },
-  "330": {
-    "rank": 330,
+  "468": {
+    "rank": 468,
     "clan_name": "月球兰德索尔禁止氪金",
     "leader_name": "华丽的碎步",
     "damage": 661600000,
     "member_num": 21,
     "grade_rank": 5622
   },
-  "331": {
-    "rank": 331,
-    "clan_name": "月夜的黑猫团",
-    "leader_name": "胖熊三十六",
-    "damage": 661600000,
-    "member_num": 30,
-    "grade_rank": 380
-  },
-  "332": {
-    "rank": 332,
+  "469": {
+    "rank": 469,
     "clan_name": "你为什么只是看着啊",
     "leader_name": "古战场逃兵",
     "damage": 661600000,
     "member_num": 23,
     "grade_rank": 2311
   },
-  "333": {
-    "rank": 333,
-    "clan_name": "放课后的下午茶",
-    "leader_name": "冷心萌与白一澄",
+  "470": {
+    "rank": 470,
+    "clan_name": "来自新世界",
+    "leader_name": "Eve",
+    "damage": 661600000,
+    "member_num": 28,
+    "grade_rank": 1264
+  },
+  "471": {
+    "rank": 471,
+    "clan_name": "幻燈",
+    "leader_name": "中年男子二号",
+    "damage": 661600000,
+    "member_num": 17,
+    "grade_rank": 2387
+  },
+  "472": {
+    "rank": 472,
+    "clan_name": "咸鱼俱乐部",
+    "leader_name": "最后的伊甸",
     "damage": 661600000,
     "member_num": 30,
-    "grade_rank": 3004
+    "grade_rank": 2145
   },
-  "334": {
-    "rank": 334,
-    "clan_name": "悠哉咸鱼Ri常",
-    "leader_name": "悠哉游玩R常",
+  "473": {
+    "rank": 473,
+    "clan_name": "千羽神社",
+    "leader_name": "王子平",
     "damage": 661600000,
-    "member_num": 5,
-    "grade_rank": 2335
+    "member_num": 28,
+    "grade_rank": 1027
   },
-  "335": {
-    "rank": 335,
-    "clan_name": "今天柳絮清完体力了吗",
-    "leader_name": "白栗栗",
-    "damage": 661600000,
-    "member_num": 29,
-    "grade_rank": 454
-  },
-  "336": {
-    "rank": 336,
-    "clan_name": "燃烧军团",
-    "leader_name": "佑树",
+  "474": {
+    "rank": 474,
+    "clan_name": "潜行的非酋集结地",
+    "leader_name": "怡藤",
     "damage": 661600000,
     "member_num": 19,
-    "grade_rank": 2445
+    "grade_rank": 1855
   },
-  "337": {
-    "rank": 337,
+  "475": {
+    "rank": 475,
+    "clan_name": "樱花庄园",
+    "leader_name": "大仙",
+    "damage": 661600000,
+    "member_num": 23,
+    "grade_rank": 1008
+  },
+  "476": {
+    "rank": 476,
+    "clan_name": "迦勒底的骑士君",
+    "leader_name": "雁夜",
+    "damage": 661600000,
+    "member_num": 30,
+    "grade_rank": 5257
+  },
+  "477": {
+    "rank": 477,
+    "clan_name": "莲华社",
+    "leader_name": "忆彤",
+    "damage": 661600000,
+    "member_num": 28,
+    "grade_rank": 1024
+  },
+  "478": {
+    "rank": 478,
+    "clan_name": "破公会吃枣药丸",
+    "leader_name": "月离殇",
+    "damage": 661600000,
+    "member_num": 19,
+    "grade_rank": 1428
+  },
+  "479": {
+    "rank": 479,
+    "clan_name": "墨家",
+    "leader_name": "未缘虚缈",
+    "damage": 661600000,
+    "member_num": 11,
+    "grade_rank": 5000
+  },
+  "480": {
+    "rank": 480,
+    "clan_name": "Lori诱拐团",
+    "leader_name": "焱阳",
+    "damage": 661600000,
+    "member_num": 29,
+    "grade_rank": 2699
+  },
+  "481": {
+    "rank": 481,
+    "clan_name": "企鹅物流",
+    "leader_name": "米线",
+    "damage": 661600000,
+    "member_num": 24,
+    "grade_rank": 883
+  },
+  "482": {
+    "rank": 482,
     "clan_name": "Mithril",
     "leader_name": "茶茶宁宁",
     "damage": 655285978,
     "member_num": 26,
     "grade_rank": 1620
   },
-  "338": {
-    "rank": 338,
+  "483": {
+    "rank": 483,
     "clan_name": "彩南学生会",
     "leader_name": "萨塔琳",
     "damage": 650800000,
     "member_num": 1,
     "grade_rank": 4867
   },
-  "339": {
-    "rank": 339,
-    "clan_name": "SOX团丶美食茶会",
-    "leader_name": "陌上key",
-    "damage": 634000000,
-    "member_num": 30,
-    "grade_rank": 26
+  "484": {
+    "rank": 484,
+    "clan_name": "天狐之社",
+    "leader_name": "特蕾西亚",
+    "damage": 620000000,
+    "member_num": 28,
+    "grade_rank": 407
   },
-  "340": {
-    "rank": 340,
+  "485": {
+    "rank": 485,
+    "clan_name": "划水玩",
+    "leader_name": "月影 佑",
+    "damage": 609600000,
+    "member_num": 18,
+    "grade_rank": 3430
+  },
+  "486": {
+    "rank": 486,
     "clan_name": "鱼鱼最喜欢摸了！",
     "leader_name": "挖矿中。上不去，开摆",
     "damage": 609200000,
     "member_num": 28,
     "grade_rank": 1767
   },
-  "341": {
-    "rank": 341,
+  "487": {
+    "rank": 487,
     "clan_name": "甜心殿可可萝孝子友",
     "leader_name": "微塵",
     "damage": 595600000,
     "member_num": 20,
     "grade_rank": 1882
   },
-  "342": {
-    "rank": 342,
+  "488": {
+    "rank": 488,
     "clan_name": "剑灵谷",
     "leader_name": "佑树",
     "damage": 595600000,
     "member_num": 30,
     "grade_rank": 5182
   },
-  "343": {
-    "rank": 343,
+  "489": {
+    "rank": 489,
     "clan_name": "守护二次元",
     "leader_name": "汉斯•亚德•普吕茨曼",
     "damage": 595600000,
     "member_num": 26,
     "grade_rank": 2199
   },
-  "344": {
-    "rank": 344,
-    "clan_name": "二次元交流部",
-    "leader_name": "祖宗",
-    "damage": 580000000,
+  "490": {
+    "rank": 490,
+    "clan_name": "兄弟同好会",
+    "leader_name": "九部邢军",
+    "damage": 595600000,
     "member_num": 29,
-    "grade_rank": 1030
+    "grade_rank": 6132
   },
-  "345": {
-    "rank": 345,
+  "491": {
+    "rank": 491,
+    "clan_name": "妖都PCR同好会",
+    "leader_name": "大火急急煮",
+    "damage": 595600000,
+    "member_num": 30,
+    "grade_rank": 351
+  },
+  "492": {
+    "rank": 492,
+    "clan_name": "浅色风铃",
+    "leader_name": "狐狸牢大",
+    "damage": 593697242,
+    "member_num": 25,
+    "grade_rank": 2012
+  },
+  "493": {
+    "rank": 493,
     "clan_name": "鸽子连结",
     "leader_name": "雪风大人",
     "damage": 564800000,
     "member_num": 26,
     "grade_rank": 885
   },
-  "346": {
-    "rank": 346,
+  "494": {
+    "rank": 494,
     "clan_name": "Fairy Bell",
     "leader_name": "迷茫的紫~工会招人中",
     "damage": 564800000,
     "member_num": 26,
     "grade_rank": 1225
   },
-  "347": {
-    "rank": 347,
-    "clan_name": "21400岛风",
-    "leader_name": "初雪樱花",
+  "495": {
+    "rank": 495,
+    "clan_name": "公主过家家",
+    "leader_name": "毛毛小仙",
+    "damage": 564800000,
+    "member_num": 30,
+    "grade_rank": 873
+  },
+  "496": {
+    "rank": 496,
+    "clan_name": "桜色漫社",
+    "leader_name": "Scarlet",
     "damage": 564800000,
     "member_num": 29,
-    "grade_rank": 725
+    "grade_rank": 496
   },
-  "348": {
-    "rank": 348,
-    "clan_name": "大云山动物园",
-    "leader_name": "马克兔",
-    "damage": 554000000,
+  "497": {
+    "rank": 497,
+    "clan_name": "小海豹分队",
+    "leader_name": "Nego",
+    "damage": 564800000,
+    "member_num": 19,
+    "grade_rank": 1387
+  },
+  "498": {
+    "rank": 498,
+    "clan_name": "美食殿堂",
+    "leader_name": "Neko喵喵喵.",
+    "damage": 564800000,
+    "member_num": 11,
+    "grade_rank": 2739
+  },
+  "499": {
+    "rank": 499,
+    "clan_name": "真夏夜的银梦",
+    "leader_name": "琴音",
+    "damage": 564800000,
+    "member_num": 29,
+    "grade_rank": 469
+  },
+  "500": {
+    "rank": 500,
+    "clan_name": "欧非守恒定律协会",
+    "leader_name": "Arthoth",
+    "damage": 564800000,
+    "member_num": 25,
+    "grade_rank": 903
+  },
+  "501": {
+    "rank": 501,
+    "clan_name": "PCR怀I曰服",
+    "leader_name": "憨憨",
+    "damage": 564800000,
+    "member_num": 10,
+    "grade_rank": 1574
+  },
+  "502": {
+    "rank": 502,
+    "clan_name": "喵仙岭",
+    "leader_name": "阿羊",
+    "damage": 564800000,
     "member_num": 30,
-    "grade_rank": 116
+    "grade_rank": 269
   },
-  "349": {
-    "rank": 349,
-    "clan_name": "罗莉收容所",
-    "leader_name": "宣告",
-    "damage": 551200000,
-    "member_num": 30,
-    "grade_rank": 524
-  },
-  "350": {
-    "rank": 350,
+  "503": {
+    "rank": 503,
     "clan_name": "黑山羊",
     "leader_name": "耶耶",
     "damage": 523200000,
     "member_num": 30,
     "grade_rank": 3470
   },
-  "351": {
-    "rank": 351,
+  "504": {
+    "rank": 504,
     "clan_name": "至臻咸鱼公会",
     "leader_name": "凯露猫猫拳",
     "damage": 520000000,
     "member_num": 29,
     "grade_rank": 1677
   },
-  "352": {
-    "rank": 352,
-    "clan_name": "ero公主焊接",
-    "leader_name": "夹心酱",
-    "damage": 510800000,
-    "member_num": 30,
-    "grade_rank": 142
-  },
-  "353": {
-    "rank": 353,
+  "505": {
+    "rank": 505,
     "clan_name": "东方幻想丶星莲船",
     "leader_name": "[u]吉良吉影",
     "damage": 510800000,
     "member_num": 24,
     "grade_rank": 959
   },
-  "354": {
-    "rank": 354,
+  "506": {
+    "rank": 506,
     "clan_name": "鳥不居",
     "leader_name": "八神太一",
     "damage": 510800000,
     "member_num": 30,
     "grade_rank": 602
   },
-  "355": {
-    "rank": 355,
-    "clan_name": "古灵精怪",
-    "leader_name": "刘玄皓（白昊）",
+  "507": {
+    "rank": 507,
+    "clan_name": "沏春",
+    "leader_name": "阿诗",
+    "damage": 510800000,
+    "member_num": 29,
+    "grade_rank": 558
+  },
+  "508": {
+    "rank": 508,
+    "clan_name": "众神眷顾幻想乡",
+    "leader_name": "卢瑟特的辉石杖傻福",
     "damage": 510800000,
     "member_num": 30,
-    "grade_rank": 150
+    "grade_rank": 1123
   },
-  "356": {
-    "rank": 356,
-    "clan_name": "小仓唯保护协会",
-    "leader_name": "太公望",
-    "damage": 510800000,
-    "member_num": 30,
-    "grade_rank": 5940
-  },
-  "357": {
-    "rank": 357,
-    "clan_name": "来自新世界",
-    "leader_name": "Eve",
-    "damage": 510800000,
-    "member_num": 28,
-    "grade_rank": 1264
-  },
-  "358": {
-    "rank": 358,
+  "509": {
+    "rank": 509,
     "clan_name": "逐火英桀的永世乐土",
     "leader_name": "欢愉令使-花火",
     "damage": 500000000,
     "member_num": 28,
     "grade_rank": 656
   },
-  "359": {
-    "rank": 359,
+  "510": {
+    "rank": 510,
     "clan_name": "游泳健身了解一下",
     "leader_name": "山桃",
     "damage": 496213068,
     "member_num": 6,
     "grade_rank": 0
   },
-  "360": {
-    "rank": 360,
-    "clan_name": "可可萝的小暖窝",
-    "leader_name": "翙灵",
-    "damage": 470800000,
-    "member_num": 30,
-    "grade_rank": 101
+  "511": {
+    "rank": 511,
+    "clan_name": "问题儿童都来自异世界",
+    "leader_name": "陈睿",
+    "damage": 484800000,
+    "member_num": 29,
+    "grade_rank": 1522
   },
-  "361": {
-    "rank": 361,
+  "512": {
+    "rank": 512,
     "clan_name": "茶社",
     "leader_name": "每天开开心心健健康康",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 88
   },
-  "362": {
-    "rank": 362,
+  "513": {
+    "rank": 513,
     "clan_name": "Sycamore",
     "leader_name": "灰村",
     "damage": 470800000,
     "member_num": 29,
     "grade_rank": 105
   },
-  "363": {
-    "rank": 363,
+  "514": {
+    "rank": 514,
     "clan_name": "可可萝0×0",
     "leader_name": "唯唯月",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 11
   },
-  "364": {
-    "rank": 364,
-    "clan_name": "听花语",
-    "leader_name": "向阳素描",
-    "damage": 470800000,
-    "member_num": 30,
-    "grade_rank": 37
-  },
-  "365": {
-    "rank": 365,
+  "515": {
+    "rank": 515,
     "clan_name": "梦幻猪猪团",
     "leader_name": "five",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 143
   },
-  "366": {
-    "rank": 366,
+  "516": {
+    "rank": 516,
     "clan_name": "来自深渊的黎明卿",
     "leader_name": "莫林",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 78
   },
-  "367": {
-    "rank": 367,
+  "517": {
+    "rank": 517,
     "clan_name": "星空下的嘟嘟幻想乡",
     "leader_name": "栗山未来",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 621
   },
-  "368": {
-    "rank": 368,
+  "518": {
+    "rank": 518,
     "clan_name": "我单推的还蛮多的",
     "leader_name": "伊卡洛斯",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 41
   },
-  "369": {
-    "rank": 369,
+  "519": {
+    "rank": 519,
     "clan_name": "穿越时空的猫",
     "leader_name": "小手一撑与世无争",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 90
   },
-  "370": {
-    "rank": 370,
+  "520": {
+    "rank": 520,
     "clan_name": "春熙春风春之恋",
     "leader_name": "Obsessive",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 0
   },
-  "371": {
-    "rank": 371,
-    "clan_name": "神乐mea超绝焊接",
-    "leader_name": "晓晓神|黑猫井长",
-    "damage": 470800000,
-    "member_num": 29,
-    "grade_rank": 449
-  },
-  "372": {
-    "rank": 372,
-    "clan_name": "怎样？打爆你！",
-    "leader_name": "明月 栞那20/17",
-    "damage": 470800000,
-    "member_num": 30,
-    "grade_rank": 185
-  },
-  "373": {
-    "rank": 373,
+  "521": {
+    "rank": 521,
     "clan_name": "Hanserena",
     "leader_name": "信封飘",
     "damage": 470800000,
     "member_num": 29,
     "grade_rank": 619
   },
-  "374": {
-    "rank": 374,
+  "522": {
+    "rank": 522,
     "clan_name": "真步真步甜心王国",
     "leader_name": "尼禄尼禄尼",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 252
   },
-  "375": {
-    "rank": 375,
+  "523": {
+    "rank": 523,
     "clan_name": "黎明和迷迭的小伙伴们",
     "leader_name": "kagurasei",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 138
   },
-  "376": {
-    "rank": 376,
+  "524": {
+    "rank": 524,
     "clan_name": "借一部油腻仙贝的本子",
     "leader_name": "阿沅",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 189
   },
-  "377": {
-    "rank": 377,
-    "clan_name": "蓝色三色堇",
-    "leader_name": "Keybord",
-    "damage": 470800000,
-    "member_num": 30,
-    "grade_rank": 48
-  },
-  "378": {
-    "rank": 378,
+  "525": {
+    "rank": 525,
     "clan_name": "让其响彻",
     "leader_name": "和真",
     "damage": 470800000,
     "member_num": 29,
     "grade_rank": 218
   },
-  "379": {
-    "rank": 379,
+  "526": {
+    "rank": 526,
     "clan_name": "藤田琴音GETDAZ",
     "leader_name": "喲吸",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 135
   },
-  "380": {
-    "rank": 380,
-    "clan_name": "可妈天下第一",
-    "leader_name": "全班第七",
-    "damage": 470800000,
-    "member_num": 30,
-    "grade_rank": 2906
-  },
-  "381": {
-    "rank": 381,
+  "527": {
+    "rank": 527,
     "clan_name": "Paralimni",
     "leader_name": "天十九",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 222
   },
-  "382": {
-    "rank": 382,
+  "528": {
+    "rank": 528,
     "clan_name": "宁宁圆桌交流会",
     "leader_name": "色兔子",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 126
   },
-  "383": {
-    "rank": 383,
+  "529": {
+    "rank": 529,
     "clan_name": "光之饭桶",
     "leader_name": "苍凉年光_",
     "damage": 470800000,
     "member_num": 30,
     "grade_rank": 219
   },
-  "384": {
-    "rank": 384,
+  "530": {
+    "rank": 530,
+    "clan_name": "古灵精怪",
+    "leader_name": "八云琳",
+    "damage": 470800000,
+    "member_num": 30,
+    "grade_rank": 46
+  },
+  "531": {
+    "rank": 531,
+    "clan_name": "苏维埃罗西亚",
+    "leader_name": "setsuna",
+    "damage": 470800000,
+    "member_num": 30,
+    "grade_rank": 322
+  },
+  "532": {
+    "rank": 532,
+    "clan_name": "要看曰出了",
+    "leader_name": "火樹银花",
+    "damage": 470800000,
+    "member_num": 30,
+    "grade_rank": 28
+  },
+  "533": {
+    "rank": 533,
     "clan_name": "划水俱乐部",
     "leader_name": "你怕不是失了智",
     "damage": 468000000,
     "member_num": 21,
     "grade_rank": 1732
   },
-  "385": {
-    "rank": 385,
+  "534": {
+    "rank": 534,
+    "clan_name": "魔仙堡",
+    "leader_name": "肠仔",
+    "damage": 468000000,
+    "member_num": 30,
+    "grade_rank": 2150
+  },
+  "535": {
+    "rank": 535,
+    "clan_name": "东海大鱼塘",
+    "leader_name": "佑树",
+    "damage": 468000000,
+    "member_num": 29,
+    "grade_rank": 4307
+  },
+  "536": {
+    "rank": 536,
     "clan_name": "下流丶你是憨太吧！",
     "leader_name": "槐诗",
     "damage": 455600000,
     "member_num": 30,
     "grade_rank": 15
   },
-  "386": {
-    "rank": 386,
+  "537": {
+    "rank": 537,
     "clan_name": "麻吉亚巴库内",
     "leader_name": "凛雪鸦",
     "damage": 455600000,
     "member_num": 30,
     "grade_rank": 149
   },
-  "387": {
-    "rank": 387,
+  "538": {
+    "rank": 538,
     "clan_name": "白毛爱好社",
     "leader_name": "仓鼠飞",
     "damage": 455600000,
     "member_num": 29,
     "grade_rank": 153
   },
-  "388": {
-    "rank": 388,
-    "clan_name": "夜梅星灯",
-    "leader_name": "JOJO",
-    "damage": 444800000,
-    "member_num": 30,
-    "grade_rank": 87
-  },
-  "389": {
-    "rank": 389,
+  "539": {
+    "rank": 539,
     "clan_name": "SOX团丶爱丽丝茶会",
     "leader_name": "艾诺",
     "damage": 444800000,
     "member_num": 30,
     "grade_rank": 178
   },
-  "390": {
-    "rank": 390,
+  "540": {
+    "rank": 540,
+    "clan_name": "洛水天依",
+    "leader_name": "炼铜强国",
+    "damage": 444800000,
+    "member_num": 30,
+    "grade_rank": 161
+  },
+  "541": {
+    "rank": 541,
     "clan_name": "北宇治吹奏部",
     "leader_name": "白坂小梅",
     "damage": 440000000,
     "member_num": 30,
     "grade_rank": 170
   },
-  "391": {
-    "rank": 391,
+  "542": {
+    "rank": 542,
     "clan_name": "薛定谔的喵窝",
     "leader_name": "灵梦的御币",
     "damage": 440000000,
     "member_num": 30,
     "grade_rank": 45
   },
-  "392": {
-    "rank": 392,
-    "clan_name": "暗影岛",
-    "leader_name": "东京",
-    "damage": 440000000,
-    "member_num": 30,
-    "grade_rank": 410
+  "543": {
+    "rank": 543,
+    "clan_name": "夜空下的星茶会",
+    "leader_name": "sus",
+    "damage": 429600000,
+    "member_num": 25,
+    "grade_rank": 1368
   },
-  "393": {
-    "rank": 393,
-    "clan_name": "战舰少女R第一镇守府",
-    "leader_name": "列克星敦是懒狼",
-    "damage": 440000000,
-    "member_num": 22,
-    "grade_rank": 1116
+  "544": {
+    "rank": 544,
+    "clan_name": "咕嚕靈波",
+    "leader_name": "一只",
+    "damage": 429200000,
+    "member_num": 28,
+    "grade_rank": 203
   },
-  "394": {
-    "rank": 394,
-    "clan_name": "无垢识空之境界",
-    "leader_name": "世楚",
-    "damage": 440000000,
+  "545": {
+    "rank": 545,
+    "clan_name": "苍之垠",
+    "leader_name": "刹那",
+    "damage": 429200000,
     "member_num": 29,
-    "grade_rank": 990
+    "grade_rank": 376
   },
-  "395": {
-    "rank": 395,
+  "546": {
+    "rank": 546,
     "clan_name": "没素质萌萌哒",
     "leader_name": "退役型谷妈",
     "damage": 415600000,
     "member_num": 24,
     "grade_rank": 706
   },
-  "396": {
-    "rank": 396,
+  "547": {
+    "rank": 547,
+    "clan_name": "放学后茶会",
+    "leader_name": "咕噜咕噜",
+    "damage": 410339796,
+    "member_num": 13,
+    "grade_rank": 5493
+  },
+  "548": {
+    "rank": 548,
     "clan_name": "CiRCLE",
     "leader_name": "朝花夕拾",
     "damage": 400000000,
     "member_num": 30,
     "grade_rank": 134
   },
-  "397": {
-    "rank": 397,
+  "549": {
+    "rank": 549,
+    "clan_name": "古典文学部kira",
+    "leader_name": "睡不醒",
+    "damage": 400000000,
+    "member_num": 26,
+    "grade_rank": 941
+  },
+  "550": {
+    "rank": 550,
     "clan_name": "公主萌音",
     "leader_name": "Oblivionis",
     "damage": 384800000,
     "member_num": 30,
     "grade_rank": 73
   },
-  "398": {
-    "rank": 398,
-    "clan_name": "幼儿园校车",
-    "leader_name": "派大星",
+  "551": {
+    "rank": 551,
+    "clan_name": "车万养老院",
+    "leader_name": "不寒",
     "damage": 384800000,
-    "member_num": 29,
-    "grade_rank": 741
-  },
-  "399": {
-    "rank": 399,
-    "clan_name": "冰川极光.Azure",
-    "leader_name": "星月极光",
-    "damage": 374000000,
     "member_num": 30,
-    "grade_rank": 107
+    "grade_rank": 5924
   },
-  "400": {
-    "rank": 400,
+  "552": {
+    "rank": 552,
+    "clan_name": "迦勒底人理保障机构",
+    "leader_name": "似蛭刀狱",
+    "damage": 384800000,
+    "member_num": 30,
+    "grade_rank": 671
+  },
+  "553": {
+    "rank": 553,
+    "clan_name": "晓山",
+    "leader_name": "佑树",
+    "damage": 378251971,
+    "member_num": 2,
+    "grade_rank": 4424
+  },
+  "554": {
+    "rank": 554,
     "clan_name": "爱因斯坦科技",
     "leader_name": "水井倒影",
     "damage": 374000000,
     "member_num": 30,
     "grade_rank": 187
   },
-  "401": {
-    "rank": 401,
+  "555": {
+    "rank": 555,
     "clan_name": "807事务所",
     "leader_name": "涅普涅普",
     "damage": 374000000,
     "member_num": 30,
     "grade_rank": 220
   },
-  "402": {
-    "rank": 402,
+  "556": {
+    "rank": 556,
     "clan_name": "黑喵骑士团",
     "leader_name": "戸隠憧子",
     "damage": 374000000,
     "member_num": 30,
     "grade_rank": 183
   },
-  "403": {
-    "rank": 403,
-    "clan_name": "寄意寒星",
-    "leader_name": "神無月朔夜",
-    "damage": 374000000,
-    "member_num": 24,
-    "grade_rank": 1512
-  },
-  "404": {
-    "rank": 404,
-    "clan_name": "月光学院",
-    "leader_name": "明非泽",
+  "557": {
+    "rank": 557,
+    "clan_name": "拜芙教",
+    "leader_name": "喵",
     "damage": 374000000,
     "member_num": 30,
-    "grade_rank": 3230
+    "grade_rank": 176
   },
-  "405": {
-    "rank": 405,
+  "558": {
+    "rank": 558,
+    "clan_name": "伊尔美格",
+    "leader_name": "缘",
+    "damage": 371912962,
+    "member_num": 7,
+    "grade_rank": 6196
+  },
+  "559": {
+    "rank": 559,
     "clan_name": "大枫树",
     "leader_name": "千岁",
     "damage": 360000000,
     "member_num": 30,
     "grade_rank": 1196
   },
-  "406": {
-    "rank": 406,
+  "560": {
+    "rank": 560,
     "clan_name": "猫猫保护协会",
     "leader_name": "奏井夕雨",
     "damage": 360000000,
     "member_num": 30,
     "grade_rank": 168
   },
-  "407": {
-    "rank": 407,
+  "561": {
+    "rank": 561,
     "clan_name": "神滨魔法联盟",
     "leader_name": "偷鸡王",
     "damage": 360000000,
     "member_num": 19,
     "grade_rank": 3795
   },
-  "408": {
-    "rank": 408,
+  "562": {
+    "rank": 562,
     "clan_name": "纯爱刀手大战牛头人",
     "leader_name": "蓝惊麟",
     "damage": 360000000,
     "member_num": 30,
     "grade_rank": 535
   },
-  "409": {
-    "rank": 409,
+  "563": {
+    "rank": 563,
     "clan_name": "只有红茶可以吗？",
     "leader_name": "摸摸大王",
     "damage": 360000000,
     "member_num": 29,
     "grade_rank": 744
   },
-  "410": {
-    "rank": 410,
-    "clan_name": "沏春",
-    "leader_name": "阿诗",
-    "damage": 360000000,
-    "member_num": 29,
-    "grade_rank": 558
-  },
-  "411": {
-    "rank": 411,
-    "clan_name": "幻燈",
-    "leader_name": "中年男子二号",
-    "damage": 360000000,
-    "member_num": 17,
-    "grade_rank": 2387
-  },
-  "412": {
-    "rank": 412,
+  "564": {
+    "rank": 564,
     "clan_name": "彼方茶会",
     "leader_name": "aya",
     "damage": 360000000,
     "member_num": 30,
     "grade_rank": 258
   },
-  "413": {
-    "rank": 413,
+  "565": {
+    "rank": 565,
     "clan_name": "焦糖布丁",
     "leader_name": "星光曌耀",
     "damage": 360000000,
     "member_num": 26,
     "grade_rank": 1463
   },
-  "414": {
-    "rank": 414,
+  "566": {
+    "rank": 566,
     "clan_name": "老咸鱼的手工农场",
     "leader_name": "呜喵",
     "damage": 360000000,
     "member_num": 6,
     "grade_rank": 5523
   },
-  "415": {
-    "rank": 415,
+  "567": {
+    "rank": 567,
     "clan_name": "樱花庄",
     "leader_name": "椎名",
     "damage": 360000000,
     "member_num": 26,
     "grade_rank": 1908
   },
-  "416": {
-    "rank": 416,
-    "clan_name": "樱花工坊",
-    "leader_name": "Yuuki",
-    "damage": 360000000,
-    "member_num": 22,
-    "grade_rank": 2024
-  },
-  "417": {
-    "rank": 417,
-    "clan_name": "GKD",
-    "leader_name": "[i]阿累",
-    "damage": 360000000,
-    "member_num": 16,
-    "grade_rank": 1302
-  },
-  "418": {
-    "rank": 418,
+  "568": {
+    "rank": 568,
     "clan_name": "欧皇研究所",
     "leader_name": "魔女大人",
     "damage": 360000000,
     "member_num": 23,
     "grade_rank": 1404
   },
-  "419": {
-    "rank": 419,
+  "569": {
+    "rank": 569,
+    "clan_name": "养老协会",
+    "leader_name": "飒飒爱死",
+    "damage": 360000000,
+    "member_num": 15,
+    "grade_rank": 3179
+  },
+  "570": {
+    "rank": 570,
+    "clan_name": "快乐攒石头",
+    "leader_name": "神奇乐园",
+    "damage": 360000000,
+    "member_num": 29,
+    "grade_rank": 1025
+  },
+  "571": {
+    "rank": 571,
+    "clan_name": "肥宅快樂水",
+    "leader_name": "沐小明",
+    "damage": 360000000,
+    "member_num": 27,
+    "grade_rank": 1352
+  },
+  "572": {
+    "rank": 572,
+    "clan_name": "雪咕花OxO",
+    "leader_name": "冬灵＆雪鸟",
+    "damage": 360000000,
+    "member_num": 24,
+    "grade_rank": 1193
+  },
+  "573": {
+    "rank": 573,
+    "clan_name": "天然呆",
+    "leader_name": "烟雨桃花",
+    "damage": 360000000,
+    "member_num": 27,
+    "grade_rank": 2133
+  },
+  "574": {
+    "rank": 574,
+    "clan_name": "与你连结的物语",
+    "leader_name": "馬沙",
+    "damage": 360000000,
+    "member_num": 27,
+    "grade_rank": 1928
+  },
+  "575": {
+    "rank": 575,
+    "clan_name": "三刀养老",
+    "leader_name": "内科学",
+    "damage": 360000000,
+    "member_num": 30,
+    "grade_rank": 1570
+  },
+  "576": {
+    "rank": 576,
+    "clan_name": "呐呐呐，罗德岛友会",
+    "leader_name": "小萌新",
+    "damage": 360000000,
+    "member_num": 30,
+    "grade_rank": 5235
+  },
+  "577": {
+    "rank": 577,
+    "clan_name": "佩可厨师团",
+    "leader_name": "菲泽克斯",
+    "damage": 360000000,
+    "member_num": 7,
+    "grade_rank": 3344
+  },
+  "578": {
+    "rank": 578,
+    "clan_name": "神击巴哈姆特",
+    "leader_name": "南小凛",
+    "damage": 360000000,
+    "member_num": 27,
+    "grade_rank": 4170
+  },
+  "579": {
+    "rank": 579,
+    "clan_name": "夏夜的星空",
+    "leader_name": "给糖跟你走",
+    "damage": 360000000,
+    "member_num": 26,
+    "grade_rank": 806
+  },
+  "580": {
+    "rank": 580,
+    "clan_name": "精灵公寓",
+    "leader_name": "猪非猪",
+    "damage": 360000000,
+    "member_num": 11,
+    "grade_rank": 4716
+  },
+  "581": {
+    "rank": 581,
+    "clan_name": "饭堂同好会",
+    "leader_name": "[s]漆黑之觋",
+    "damage": 360000000,
+    "member_num": 24,
+    "grade_rank": 1715
+  },
+  "582": {
+    "rank": 582,
     "clan_name": "素晴茶会",
     "leader_name": "ykk",
     "damage": 358800000,
     "member_num": 30,
     "grade_rank": 74
   },
-  "420": {
-    "rank": 420,
+  "583": {
+    "rank": 583,
     "clan_name": "夕月流觞",
     "leader_name": "我xcw又没暴击",
     "damage": 343200000,
     "member_num": 30,
     "grade_rank": 145
   },
-  "421": {
-    "rank": 421,
-    "clan_name": "咸鱼大家庭没你真不行",
-    "leader_name": "劳伦缇娜",
-    "damage": 343200000,
-    "member_num": 25,
-    "grade_rank": 1648
-  },
-  "422": {
-    "rank": 422,
-    "clan_name": "天外之花",
-    "leader_name": "cxins",
-    "damage": 320000000,
-    "member_num": 30,
-    "grade_rank": 110
-  },
-  "423": {
-    "rank": 423,
+  "584": {
+    "rank": 584,
     "clan_name": "母猪产后护理",
     "leader_name": "魔灵",
     "damage": 304800000,
     "member_num": 30,
     "grade_rank": 585
   },
-  "424": {
-    "rank": 424,
-    "clan_name": "姬佬集聚地",
-    "leader_name": "佑树",
+  "585": {
+    "rank": 585,
+    "clan_name": "翻斗后花园",
+    "leader_name": "井上骑士-李嘉图",
     "damage": 304800000,
-    "member_num": 30,
-    "grade_rank": 4389
+    "member_num": 23,
+    "grade_rank": 1265
   },
-  "425": {
-    "rank": 425,
+  "586": {
+    "rank": 586,
     "clan_name": "二刺猿",
     "leader_name": "真王无敌",
     "damage": 301600000,
     "member_num": 29,
     "grade_rank": 4620
   },
-  "426": {
-    "rank": 426,
-    "clan_name": "笹木竹业",
-    "leader_name": "Aly",
-    "damage": 290800000,
-    "member_num": 30,
-    "grade_rank": 190
-  },
-  "427": {
-    "rank": 427,
-    "clan_name": "要看曰出了",
-    "leader_name": "火樹银花",
-    "damage": 290800000,
-    "member_num": 30,
-    "grade_rank": 28
-  },
-  "428": {
-    "rank": 428,
+  "587": {
+    "rank": 587,
     "clan_name": "兰德索尔大饭堂",
     "leader_name": "幻想杀手",
     "damage": 286476090,
     "member_num": 25,
     "grade_rank": 1300
   },
-  "429": {
-    "rank": 429,
+  "588": {
+    "rank": 588,
     "clan_name": "暗影堡",
     "leader_name": "由比滨结衣",
     "damage": 280000000,
     "member_num": 11,
     "grade_rank": 6680
   },
-  "430": {
-    "rank": 430,
-    "clan_name": "佐伯湾联合舰队",
-    "leader_name": "江枫",
-    "damage": 275600000,
-    "member_num": 30,
-    "grade_rank": 10
+  "589": {
+    "rank": 589,
+    "clan_name": "老咸鱼公会",
+    "leader_name": "M79咸鱼精",
+    "damage": 270097639,
+    "member_num": 15,
+    "grade_rank": 5016
   },
-  "431": {
-    "rank": 431,
+  "590": {
+    "rank": 590,
     "clan_name": "乖离型2233协会",
     "leader_name": "HaHa明曰",
     "damage": 260000000,
     "member_num": 30,
     "grade_rank": 29
   },
-  "432": {
-    "rank": 432,
+  "591": {
+    "rank": 591,
     "clan_name": "淤泥中的白莲",
     "leader_name": "杨",
     "damage": 260000000,
     "member_num": 24,
     "grade_rank": 3143
   },
-  "433": {
-    "rank": 433,
-    "clan_name": "早安社",
-    "leader_name": "觉悟ZERO3",
+  "592": {
+    "rank": 592,
+    "clan_name": "雪地飚蛙",
+    "leader_name": "騷狐",
     "damage": 260000000,
     "member_num": 30,
-    "grade_rank": 239
+    "grade_rank": 482
   },
-  "434": {
-    "rank": 434,
-    "clan_name": "公主过家家",
-    "leader_name": "毛毛小仙",
+  "593": {
+    "rank": 593,
+    "clan_name": "万物皆可吃",
+    "leader_name": "小梨花",
     "damage": 260000000,
     "member_num": 30,
-    "grade_rank": 873
+    "grade_rank": 518
   },
-  "435": {
-    "rank": 435,
-    "clan_name": "车万养老院",
-    "leader_name": "不寒",
-    "damage": 260000000,
-    "member_num": 30,
-    "grade_rank": 5924
-  },
-  "436": {
-    "rank": 436,
-    "clan_name": "Violet",
-    "leader_name": "彼得他大帝.",
-    "damage": 260000000,
-    "member_num": 23,
-    "grade_rank": 1793
-  },
-  "437": {
-    "rank": 437,
-    "clan_name": "Akity Park",
-    "leader_name": "Yukari196",
-    "damage": 260000000,
-    "member_num": 21,
-    "grade_rank": 1473
-  },
-  "438": {
-    "rank": 438,
+  "594": {
+    "rank": 594,
     "clan_name": "全员攻击加成刀刀暴击",
     "leader_name": "九石玉",
     "damage": 249600000,
     "member_num": 28,
     "grade_rank": 982
   },
-  "439": {
-    "rank": 439,
+  "595": {
+    "rank": 595,
     "clan_name": "咸鱼翻车俎",
     "leader_name": "闇鸦",
     "damage": 249600000,
     "member_num": 30,
     "grade_rank": 1694
   },
-  "440": {
-    "rank": 440,
+  "596": {
+    "rank": 596,
+    "clan_name": "洛斯里克大书库",
+    "leader_name": "水悦",
+    "damage": 249200000,
+    "member_num": 26,
+    "grade_rank": 1581
+  },
+  "597": {
+    "rank": 597,
     "clan_name": "仓本千奈太可爱啦♪",
     "leader_name": "夏木云岚",
     "damage": 234000000,
     "member_num": 30,
     "grade_rank": 79
   },
-  "441": {
-    "rank": 441,
-    "clan_name": "浅色风铃",
-    "leader_name": "狐狸牢大",
+  "598": {
+    "rank": 598,
+    "clan_name": "书语情话",
+    "leader_name": "瘾",
     "damage": 234000000,
     "member_num": 25,
-    "grade_rank": 2012
+    "grade_rank": 1098
   },
-  "442": {
-    "rank": 442,
+  "599": {
+    "rank": 599,
+    "clan_name": "doge",
+    "leader_name": "xc55",
+    "damage": 234000000,
+    "member_num": 24,
+    "grade_rank": 920
+  },
+  "600": {
+    "rank": 600,
     "clan_name": "人生难得摸",
     "leader_name": "天魔baka",
     "damage": 218400000,
     "member_num": 26,
     "grade_rank": 2586
   },
-  "443": {
-    "rank": 443,
+  "601": {
+    "rank": 601,
     "clan_name": "九维界",
     "leader_name": "君",
     "damage": 218400000,
     "member_num": 4,
     "grade_rank": 6089
   },
-  "444": {
-    "rank": 444,
-    "clan_name": "魔仙堡",
-    "leader_name": "肠仔",
+  "602": {
+    "rank": 602,
+    "clan_name": "cy永远滴神",
+    "leader_name": "Paua",
     "damage": 218400000,
-    "member_num": 30,
-    "grade_rank": 2150
+    "member_num": 22,
+    "grade_rank": 1313
   },
-  "445": {
-    "rank": 445,
-    "clan_name": "月上神明",
-    "leader_name": "騎士君",
-    "damage": 218400000,
-    "member_num": 30,
-    "grade_rank": 487
-  },
-  "446": {
-    "rank": 446,
-    "clan_name": "佛系领低保",
-    "leader_name": "暮叶",
-    "damage": 218400000,
-    "member_num": 30,
-    "grade_rank": 3440
-  },
-  "447": {
-    "rank": 447,
+  "603": {
+    "rank": 603,
     "clan_name": "梦梦公主团",
     "leader_name": "星乃一歌",
     "damage": 218320388,
     "member_num": 4,
     "grade_rank": 6395
   },
-  "448": {
-    "rank": 448,
-    "clan_name": "养老协会",
-    "leader_name": "飒飒爱死",
-    "damage": 180000000,
-    "member_num": 15,
-    "grade_rank": 3179
-  },
-  "449": {
-    "rank": 449,
-    "clan_name": "雲夢澤",
-    "leader_name": "纯粹容器",
-    "damage": 180000000,
-    "member_num": 29,
-    "grade_rank": 1244
-  },
-  "450": {
-    "rank": 450,
+  "604": {
+    "rank": 604,
     "clan_name": "不会还有人玩fgo吧",
     "leader_name": "大仲树",
     "damage": 180000000,
     "member_num": 28,
     "grade_rank": 682
   },
-  "451": {
-    "rank": 451,
-    "clan_name": "守夜人N.W.",
-    "leader_name": "七星碎月",
+  "605": {
+    "rank": 605,
+    "clan_name": "咸鱼宅基地",
+    "leader_name": "我是shayu",
     "damage": 180000000,
-    "member_num": 23,
-    "grade_rank": 2134
+    "member_num": 30,
+    "grade_rank": 6370
   },
-  "452": {
-    "rank": 452,
-    "clan_name": "碎月柠檬妙妙屋",
-    "leader_name": "夏",
+  "606": {
+    "rank": 606,
+    "clan_name": "久岛鸥",
+    "leader_name": "猫宫猫宫",
     "damage": 180000000,
-    "member_num": 28,
-    "grade_rank": 704
+    "member_num": 30,
+    "grade_rank": 91
   },
-  "453": {
-    "rank": 453,
-    "clan_name": "快乐攒石头",
-    "leader_name": "神奇乐园",
+  "607": {
+    "rank": 607,
+    "clan_name": "遗忘之旅",
+    "leader_name": "冥未",
     "damage": 180000000,
-    "member_num": 29,
-    "grade_rank": 1025
+    "member_num": 1,
+    "grade_rank": 4392
   },
-  "454": {
-    "rank": 454,
-    "clan_name": "人理续存保障机构",
-    "leader_name": "踏风归",
-    "damage": 180000000,
-    "member_num": 29,
-    "grade_rank": 1328
-  },
-  "455": {
-    "rank": 455,
-    "clan_name": "电焊厂",
-    "leader_name": "安洁莉卡",
-    "damage": 180000000,
-    "member_num": 27,
-    "grade_rank": 4149
-  },
-  "456": {
-    "rank": 456,
+  "608": {
+    "rank": 608,
     "clan_name": "海猫茶馆",
     "leader_name": "火玄",
     "damage": 150800000,
     "member_num": 28,
     "grade_rank": 1547
   },
-  "457": {
-    "rank": 457,
+  "609": {
+    "rank": 609,
+    "clan_name": "折翼的老大哥",
+    "leader_name": "比尔格的祝福",
+    "damage": 150800000,
+    "member_num": 30,
+    "grade_rank": 114
+  },
+  "610": {
+    "rank": 610,
     "clan_name": "梅茵工坊",
     "leader_name": "罗洁梅茵",
     "damage": 144165543,
     "member_num": 30,
     "grade_rank": 5762
   },
-  "458": {
-    "rank": 458,
+  "611": {
+    "rank": 611,
     "clan_name": "美食殿堂",
     "leader_name": "mithlly",
     "damage": 140000000,
     "member_num": 30,
     "grade_rank": 2641
   },
-  "459": {
-    "rank": 459,
-    "clan_name": "老咸鱼公会",
-    "leader_name": "M79咸鱼精",
-    "damage": 139062157,
-    "member_num": 15,
-    "grade_rank": 5016
+  "612": {
+    "rank": 612,
+    "clan_name": "星空下的咸鱼",
+    "leader_name": "入梦星空",
+    "damage": 140000000,
+    "member_num": 30,
+    "grade_rank": 64
   },
-  "460": {
-    "rank": 460,
+  "613": {
+    "rank": 613,
+    "clan_name": "佩可佩可",
+    "leader_name": "小猫抓抓",
+    "damage": 125441937,
+    "member_num": 28,
+    "grade_rank": 1471
+  },
+  "614": {
+    "rank": 614,
+    "clan_name": "不是鲈鱼，是鱼露哦",
+    "leader_name": "公主病六O肆",
+    "damage": 124800000,
+    "member_num": 30,
+    "grade_rank": 1511
+  },
+  "615": {
+    "rank": 615,
+    "clan_name": "奶糖柠檬水",
+    "leader_name": "Shelter",
+    "damage": 124800000,
+    "member_num": 26,
+    "grade_rank": 2186
+  },
+  "616": {
+    "rank": 616,
     "clan_name": "失乐园",
     "leader_name": "生人",
     "damage": 114926312,
     "member_num": 29,
     "grade_rank": 5681
   },
-  "461": {
-    "rank": 461,
+  "617": {
+    "rank": 617,
     "clan_name": "上流丶先生请你清醒点",
     "leader_name": "委屈我了（ 10",
     "damage": 109200000,
     "member_num": 30,
     "grade_rank": 24
   },
-  "462": {
-    "rank": 462,
+  "618": {
+    "rank": 618,
     "clan_name": "野芳佳木",
     "leader_name": "宗介",
     "damage": 109200000,
     "member_num": 25,
     "grade_rank": 2198
   },
-  "463": {
-    "rank": 463,
+  "619": {
+    "rank": 619,
     "clan_name": "这铜还炼不炼了",
     "leader_name": "Railgun",
     "damage": 109200000,
     "member_num": 30,
     "grade_rank": 7012
   },
-  "464": {
-    "rank": 464,
-    "clan_name": "除不尽",
-    "leader_name": "十三",
+  "620": {
+    "rank": 620,
+    "clan_name": "孤独小屋",
+    "leader_name": " vivi",
     "damage": 109200000,
-    "member_num": 29,
-    "grade_rank": 509
+    "member_num": 1,
+    "grade_rank": 6774
   },
-  "465": {
-    "rank": 465,
-    "clan_name": "北方栖姬",
-    "leader_name": "谋勇兼备",
+  "621": {
+    "rank": 621,
+    "clan_name": "此花亭",
+    "leader_name": "倾星辰",
     "damage": 109200000,
-    "member_num": 18,
-    "grade_rank": 1052
+    "member_num": 30,
+    "grade_rank": 3108
   },
-  "466": {
-    "rank": 466,
+  "622": {
+    "rank": 622,
+    "clan_name": "慈父之音",
+    "leader_name": "老公",
+    "damage": 109200000,
+    "member_num": 26,
+    "grade_rank": 2508
+  },
+  "623": {
+    "rank": 623,
+    "clan_name": "未闻花名",
+    "leader_name": "佑树",
+    "damage": 109200000,
+    "member_num": 30,
+    "grade_rank": 2834
+  },
+  "624": {
+    "rank": 624,
+    "clan_name": "咸鱼塘",
+    "leader_name": "雷恩奥古斯都",
+    "damage": 109200000,
+    "member_num": 30,
+    "grade_rank": 2679
+  },
+  "625": {
+    "rank": 625,
+    "clan_name": "魔法烧酒",
+    "leader_name": "Ad astra",
+    "damage": 109200000,
+    "member_num": 30,
+    "grade_rank": 359
+  },
+  "626": {
+    "rank": 626,
+    "clan_name": "东方幻想乡",
+    "leader_name": "九天重唱之云",
+    "damage": 106960240,
+    "member_num": 10,
+    "grade_rank": 4251
+  },
+  "627": {
+    "rank": 627,
     "clan_name": "学园都市",
     "leader_name": "段干寺强",
     "damage": 90246811,
     "member_num": 26,
     "grade_rank": 7250
   },
-  "467": {
-    "rank": 467,
+  "628": {
+    "rank": 628,
+    "clan_name": "雨落祈君桓",
+    "leader_name": "宇轩",
+    "damage": 42187914,
+    "member_num": 3,
+    "grade_rank": 4648
+  },
+  "629": {
+    "rank": 629,
+    "clan_name": "彩虹社",
+    "leader_name": "Nanash11",
+    "damage": 25352275,
+    "member_num": 28,
+    "grade_rank": 2366
+  },
+  "630": {
+    "rank": 630,
     "clan_name": "兰德索尔疗养院",
     "leader_name": "咕哒子",
     "damage": 23662324,
     "member_num": 30,
     "grade_rank": 3851
+  },
+  "631": {
+    "rank": 631,
+    "clan_name": "抓捕珠玉协会",
+    "leader_name": "發洸的鹿尾魚",
+    "damage": 2400148,
+    "member_num": 30,
+    "grade_rank": 1275
   }
 }
